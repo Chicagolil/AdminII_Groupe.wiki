@@ -7,3 +7,7 @@
 
 * ajout du certificat tls dans le fichier compose du service mail
 <img width="445" alt="Capture d’écran 2024-04-15 à 11 34 22" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/22d9c89f-1684-45ff-847a-a7d676124205">
+
+* ajout d'utilisateur mail
+
+commande: docker exec -ti mail setup email add user@l2-3.ephec-ti.be. --> ajoute l adresse user

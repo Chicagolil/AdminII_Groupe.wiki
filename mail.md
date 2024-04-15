@@ -26,7 +26,7 @@ commande: docker exec -ti mail setup email add user@l2-3.ephec-ti.be. --> ajoute
 <img width="979" alt="Capture d’écran 2024-04-15 à 11 46 49" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/fc3ce1cb-1eaa-4595-8a94-a744598398fb">
 <img width="1377" alt="Capture d’écran 2024-04-15 à 11 47 23" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/61f80b4a-6b90-44cf-abb6-fb0e2c60ba02">
 
-*filtrage du spam
+* filtrage du spam
 
 <img width="1033" alt="Capture d’écran 2024-04-15 à 11 48 31" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/c59d9db2-0fe5-415d-8505-cfd433e363f5">
 

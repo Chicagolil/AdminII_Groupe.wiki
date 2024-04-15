@@ -1,0 +1,9 @@
+* mise en place du RR MX mail
+<img width="374" alt="Capture d’écran 2024-04-15 à 11 32 19" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/d1f240b0-8696-49e0-86ec-4bf2ca56d726">
+
+* répertoire mail
+<img width="416" alt="Capture d’écran 2024-04-15 à 11 33 31" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/59c52328-5e28-40e0-a33c-12613f34bd40">
+
+
+* ajout du certificat tls dans le fichier compose du service mail
+<img width="445" alt="Capture d’écran 2024-04-15 à 11 34 22" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/22d9c89f-1684-45ff-847a-a7d676124205">

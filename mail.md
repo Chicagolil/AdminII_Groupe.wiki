@@ -11,3 +11,9 @@
 * ajout d'utilisateur mail
 
 commande: docker exec -ti mail setup email add user@l2-3.ephec-ti.be. --> ajoute l adresse user
+
+* Record spf
+
+<img width="303" alt="Capture d’écran 2024-04-15 à 11 41 51" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/6f5cecf0-5c8e-4299-aa69-c258ce05ed71">
+
+* 

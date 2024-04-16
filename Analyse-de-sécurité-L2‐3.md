@@ -15,9 +15,11 @@
 
 ### Serveur Web
 
-* les sites webs
+* les sites webs : www.l2-3.ephec-ti.be et blog.l2-3.ephec-ti.be 
 
-* la db
+* la db 
+
+* 3 Container Docker : 
 
 ### Serveur Dns
 
@@ -32,5 +34,7 @@
 * Hacking : 
 
 * Ddos :
+
+* Virus : 
 
 

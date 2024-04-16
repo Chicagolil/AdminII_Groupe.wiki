@@ -24,3 +24,13 @@
 * Sous domaine l2-3.ephec-ti.be
 
 * les fichiers de configuration
+
+## Identification des Vulnérabilités et menaces
+
+### Vps
+
+## Hacking : 
+
+## Ddos :
+
+

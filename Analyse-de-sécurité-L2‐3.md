@@ -13,6 +13,10 @@
 
 * les boites mails 
 
+* confidentialité des données
+
+* L'intégrité des données
+
 ### Serveur Web
 
 * les sites webs : www.l2-3.ephec-ti.be et blog.l2-3.ephec-ti.be 
@@ -41,5 +45,13 @@
 * Ddos : elle vise à rendre une machine ou un réseau indisponible en inondant le serveur de requetes. Une attaque peut rendre le vps complètement hs et cela enleveraient la disponibilité de  tous les services et applications qui sont dessus.
 
 * Virus : Si un virus venait à etre sur le vps, il pourrait corrompre ses données ainsi que servir de propogation à ce virus vers d'autres systèmes. Il est donc primordial que cela n'arrive pas
+
+### Serveur Mail
+
+* Spoofing
+
+* Ddos
+
+* Spam
 
 

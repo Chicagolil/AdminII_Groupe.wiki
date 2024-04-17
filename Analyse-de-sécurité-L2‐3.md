@@ -2,7 +2,7 @@
 
 ### VPS
 
-* fourni par ovh
+* Nous utilisons le vps de léon pour la mise en place des différents service
 
 * IP: 54.37.13.182
 

@@ -48,10 +48,17 @@
 
 ### Serveur Mail
 
-* Spoofing
+* Spoofing : cela consiste à envoyer des messages depuis une adresse email qui semble être fiable, mais qui ne l'est pas. 
 
-* Ddos
+* Ddos : comme expliquer ci-dessus, les attaques ddos visent à rendre un service et dans notre cas un serveur de messagerie indisponible en faisant une surcharge de trafic. Cela empêche les utilisateurs d'accéder au service de messagerie.
 
-* Spam
+* Spam: le spam n'est pas forcément dangereux mais cela peut encombrer les boîtes de réception et masquer les communications importantes, en plus de potentiellement contenir des virus ou autres.
+
+* Confidentialité et intégrité des données: Avec des protocoles de messagerie comme SMTP, POP3 et IMAP sont utilisé, les données sont envoyées en clair, ce qui expose les communications à des risques d'interception et de consultation par des tiers.
+
+
+* Man in the middle : le hackeur va intercepter la communication entre deux personnes sans qu elles ne s'en rendent compte. Celui-ci peut lire, modifier et rediriger les données, compromettant donc la confidentialité et l'intégrité de celle-ci.
+
+* controle d'accès : Cela va définir qui peut accéder à tels informations sur un serveur de messagerie. Il faut donc empecher l'accès non autorisé au mail et aux données personelles 
 
 

@@ -21,8 +21,8 @@
 
 * 3 Container Docker : 
 - un pour le service nginx qui sera le seul accessible depuis l'extérieur. C'est de la que les utilisateurs pourront consulter nos sites. Ceux-ci sont disponible en https via le port 443. Il est donc indispensable que celui-ci soit toujours disponible car ils communiquent avec les 2 autres containers étant la db et le php
-- Ensuite, nous avons un container pour la db qui va gèrer tous ce qui touche à notre base de données maria db. Celui-ci est seulement accessible depuis notre serveur web
-- Enfin, nous avons le container php
+- Ensuite, nous avons un container pour la db qui va gèrer tous ce qui touche à notre base de données maria db. Celui-ci est seulement accessible depuis notre serveur web.
+- Enfin, nous avons le container php comme nginx n'execute pas directement du php, nous devons executer ce conteneur qui va gèrer cela pour lui. Le script php qu'il contient va entre autre se connecter à la db pour afficher la table des produits.
 
 ### Serveur Dns
 

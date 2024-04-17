@@ -30,6 +30,11 @@
 
 * les fichiers de configuration
 
+
+### Réputation
+
+* Bien que cela est "fictif" dans le cadres de nos tp, si nous étions dans un cadre professionnel, la disponibilité de nos différents services ainsi que la protection des données seraient primordial. Nous allons donc essayer de travailler ici comme ci-nous étions dans ce cadre et que nous devions garder une réputation fiable.
+
 ## Identification des Vulnérabilités et menaces
 
 ### Vps

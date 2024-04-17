@@ -36,7 +36,7 @@
 
 ### Vps
 
-* Hacking : Normalement seuls les membres de ce groupe peuvent se connecter sur le vps de léon. Mais un hackeur pourraient exploiter une faille de sécurité et réussir à se connecter au vps de léon ce qui pourrait causer des dommages et la perter des différents services ou encore utiliser celui-ci à ses fins. Il est donc primordial de sécuriser la gestion des accès au vps.
+* Hacking : Normalement seuls les membres de ce groupe peuvent se connecter sur le vps de léon. Mais un hackeur pourraient exploiter une faille de sécurité et réussir à se connecter au vps de léon ce qui pourrait causer des dommages et la perte des différents services ou encore utiliser celui-ci à ses fins. Il est donc primordial de sécuriser la gestion des accès au vps.
 
 * Ddos : elle vise à rendre une machine ou un réseau indisponible en inondant le serveur de requetes. Une attaque peut rendre le vps complètement hs et cela enleveraient la disponibilité de  tous les services et applications qui sont dessus.
 

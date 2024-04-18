@@ -50,11 +50,23 @@
 
 * Spoofing : cela consiste à envoyer des messages depuis une adresse email qui semble être fiable, mais qui ne l'est pas. Le risque est donc de tromper les gens.
 
+Vulnérabilités --> Mauvaise vérification des signatures d'authentification dans les en têtes des mails.
+               --> Absence de politiques strictes de validation des adresses ( DMARC, DKIM,).
+
 * Ddos : comme expliquer ci-dessus, les attaques ddos visent à rendre un service et dans notre cas un serveur de messagerie indisponible en faisant une surcharge de trafic. Cela empêche les utilisateurs d'accéder au service de messagerie.
+
+Vulnérabilités --> Capacité de traitement insuffisante pour gérer les pics de trafic anormaux.
+               --> Faible capacité de filtrage et de blocage des requêtes anormales.
 
 * Spam: le spam n'est pas forcément dangereux mais cela peut encombrer les boîtes de réception et masquer les communications importantes, en plus de potentiellement contenir des virus ou autres.
 
+Vulnérabilités --> Configuration inadéquate des filtres anti-spam permettant aux spams de passer.
+               --> Pas de surveillances des activitées spam suspecte.
+
 * Confidentialité et intégrité des données: Avec des protocoles de messagerie comme SMTP, POP3 et IMAP sont utilisé, les données sont envoyées en clair, ce qui expose les communications à des risques d'interception et de consultation par des tiers.
+
+Vulnérabilités -->Transmission de données en clair via des protocoles non sécurisés (SMTP, POP3, IMAP sans TLS).
+               -->Stockage des e-mails sans chiffrement, exposant les données à des accès non autorisés.
 
 * Man in the middle : le hackeur va intercepter la communication entre deux personnes sans qu elles ne s'en rendent compte. Celui-ci peut lire, modifier et rediriger les données, compromettant donc la confidentialité et l'intégrité de celle-ci.
 

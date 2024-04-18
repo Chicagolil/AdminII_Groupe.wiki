@@ -92,12 +92,38 @@ Vulnérabilités<br> --> Mauvaise gestion des autorisations sur les boîtes aux 
 
 ### Serveur Web
 
-* Ddos
+* **Ddos** : dans ce cas ci il existe plusieurs types d'attaques par surcharge : l'attaquant peut surcharge de la structure des documents. Il peut surcharger les documents eux-meme en augmentant leurs tailles. Ou il peut encore comme expliquer ci dessus créer une surcharge de trafic.
 
-* injection sql
+Vulnérabilités <br>
 
-* Cross-site scripting
+ --> Pas assez de bande passante: comme Les services web, dépendant fortement de la disponibilité du réseau et des ressources du serveur, ils peuvent être incapables de gérer les volumes élevés de trafic générés pendant une attaque DDoS.<br>
+--> Absence de solutions de mitigation et de filtration des attaques DDoS : Sans outils appropriés pour filtrer et atténuer le trafic malveillant, notre services web est vulnérable aux attaques.<br>
+--> Manque de redondance et de failover : Une infrastructure de service web sans redondance adéquate ou de failover risque de ne pas pouvoir maintenir le serveur web actif lors d'une attaque DDoS. 
 
-* Controle d'accès
+* **injection sql** : le but ici est d'injecter une version modifiée du code sql. Ces commandes peuvent modifier ou détruire des données, voler des informations, ou obtenir un contrôle non autorisé de la db.
+Vulnérabilités <br> 
 
+--> Faiblesses dans le filtrage ou la validation des entrées permettant l'insertion de code SQL malveillant dans les formulaires ou les requêtes URL.
+--> Utilisation de logiciels ou de frameworks ancien qui ne disposent pas de protections contre les injections SQL.<br> 
+--> Absence des privilèges minimum ou de restriction dans la db, permettant de faire ce que l'on veut dessus.
+
+* **Cross-site scripting** : Le cross-site scripting est une vulnérabilité dans les applications web qui permet à un attaquant d'injecter du code js dans les pages des utilisateurs. Ceci peut être utilisé pour voler des informations ou bien rediriger vers des sites malveillants.
+
+Vulnérabilités <br>
+--> Manque de validation des entrées utilisateur permettant l'insertion de scripts malveillants dans nos pages web.<br>
+--> Mauvaise configuration des en-têtes HTTP de sécurité qui peuvent prévenir les attaques Crosse-site.
+
+
+* Controle d'accès: Une gestion mauvaise du contrôle d'accès peut permettre à des utilisateurs non autorisés d'accéder à des informations sensibles ou d'exécuter des actions qui devraient être restreintes.
+
+Vulnérabilités <br>
+--> Contrôle d'accès insuffisant ou mal configuré qui ne restreint pas l'accès aux ressources sensibles du serveur.<br>
+--> Mauvaise gestion des sessions et des authentifications, permettant des usurpations d'identité ou des accès non autorisés.<br>
+--> Manque de mécanismes de vérification et de validation des droits utilisateur avant l'accès aux fonctions critiques.
+
+* Https
+
+* Problème lié à la db
+
+### Dns
 

@@ -114,16 +114,16 @@ Vulnérabilités <br>
 --> Mauvaise configuration des en-têtes HTTP de sécurité qui peuvent prévenir les attaques Crosse-site.
 
 
-* Controle d'accès: Une gestion mauvaise du contrôle d'accès peut permettre à des utilisateurs non autorisés d'accéder à des informations sensibles ou d'exécuter des actions qui devraient être restreintes.
+* **Controle d'accès**: Une gestion mauvaise du contrôle d'accès peut permettre à des utilisateurs non autorisés d'accéder à des informations sensibles ou d'exécuter des actions qui devraient être restreintes.
 
 Vulnérabilités <br>
 --> Contrôle d'accès insuffisant ou mal configuré qui ne restreint pas l'accès aux ressources sensibles du serveur.<br>
 --> Mauvaise gestion des sessions et des authentifications, permettant des usurpations d'identité ou des accès non autorisés.<br>
 --> Manque de mécanismes de vérification et de validation des droits utilisateur avant l'accès aux fonctions critiques.
 
-* Https
+* **Https**: Le protocole HTTP transmet les données sans les crypter. Donc quoi que ce soit entre l'utilisateur et le serveur web peut voir les requêtes qui y sont et les modifier.
 
-* Problème lié à la db
+* Problème lié à la db :
 
 ### Dns
 

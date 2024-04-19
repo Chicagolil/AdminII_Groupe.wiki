@@ -2,9 +2,9 @@
 
 **Noppe Hugo** **NoppeHugo**
 
-**De Ryckel Léon** **Chicagolil**
+**De Ryckel Léon** 
 
-**Devroye Lilian**
+**Devroye Lilian** **Chicagolil**
 
 **Derruine Gaspard**
 

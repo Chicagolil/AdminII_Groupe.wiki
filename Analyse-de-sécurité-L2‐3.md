@@ -46,7 +46,7 @@ Vulnérabilités<br>  --> Faiblesses dans les configurations des services qui pe
                 --> Utilisation de mots de passe faibles qui peuvent être facilement devinés ou craqués par des attaques de force brute.<br>
                 --> Absence de mises à jour régulières du système, laissant des failles de sécurité non corrigées.
 
-* **Ddos** : elle vise à rendre une machine ou un réseau indisponible en inondant le serveur de requetes. Une attaque peut rendre le vps complètement hs et cela enleveraient la disponibilité de  tous les services et applications qui sont dessus.
+* **Dos** : elle vise à rendre une machine ou un réseau indisponible en inondant le serveur de requetes. Une attaque peut rendre le vps complètement hs et cela enleveraient la disponibilité de  tous les services et applications qui sont dessus.
 
 Vulnérabilités<br>  --> Capacité de bande passante insuffisante pour gérer une attaque DDoS.<br>
                 --> Manque de solutions de gestions pour filtrer le trafic illégitime avant qu'il n'atteigne le serveur.<br>
@@ -65,7 +65,7 @@ Vulnérabilités<br>   --> Absence de logiciels antivirus ou de détection d'int
 Vulnérabilités<br> --> Mauvaise vérification des signatures d'authentification dans les en têtes des mails.<br>
                --> Absence de politiques strictes de validation des adresses ( DMARC, DKIM,).
 
-* **Ddos** : comme expliquer ci-dessus, les attaques ddos visent à rendre un service et dans notre cas un serveur de messagerie indisponible en faisant une surcharge de trafic. Cela empêche les utilisateurs d'accéder au service de messagerie.
+* **Dos** : comme expliquer ci-dessus, les attaques dos visent à rendre un service et dans notre cas un serveur de messagerie indisponible en faisant une surcharge de trafic. Cela empêche les utilisateurs d'accéder au service de messagerie.
 
 Vulnérabilités<br> --> Capacité de traitement insuffisante pour gérer les pics de trafic anormaux.<br>
                --> Faible capacité de filtrage et de blocage des requêtes anormales.
@@ -92,7 +92,7 @@ Vulnérabilités<br> --> Mauvaise gestion des autorisations sur les boîtes aux 
 
 ### Serveur Web
 
-* **Ddos** : dans ce cas ci il existe plusieurs types d'attaques par surcharge : l'attaquant peut surcharge de la structure des documents. Il peut surcharger les documents eux-meme en augmentant leurs tailles. Ou il peut encore comme expliquer ci dessus créer une surcharge de trafic.
+* **Dos** : dans ce cas ci il existe plusieurs types d'attaques par surcharge : l'attaquant peut surcharge de la structure des documents. Il peut surcharger les documents eux-meme en augmentant leurs tailles. Ou il peut encore comme expliquer ci dessus créer une surcharge de trafic.
 
 Vulnérabilités <br>
 
@@ -127,3 +127,20 @@ Vulnérabilités <br>
 
 ### Dns
 
+* **Dos (déni de service)**: Une attaque par déni de service sur un serveur DNS consiste à inonder ce serveur de requêtes excessives dans le but de saturer ses ressources, le rendant ainsi incapable de répondre aux requêtes légitimes.
+
+Vulnérabilités <br>
+--> Capacité de bande passante insuffisante pour absorber le volume de trafic généré par l'attaque ou qui est vulnérable à l'amplification.<br>
+--> Manque de mesures de sécurité pour filtrer et limiter le trafic dns suspect.
+
+* **Spoofing**: le spoofing DNS est une technique par laquelle un attaquant déguise ses requêtes ou ses réponses DNS afin de tromper les utilisateurs ou les systèmes en leur faisant croire qu'ils communiquent avec un serveur légitime.
+
+Vulnérabilités <br>
+--> Non-vérification ou validation insuffisante de l'authenticité des réponses DNS.<br>
+--> Manque d'implémentation de sécurités telles que DNSSEC qui aide à authentifier les sources des données DNS.
+
+* **cache poisoning**
+
+* **Tunneling**
+
+* **Man in the middle**

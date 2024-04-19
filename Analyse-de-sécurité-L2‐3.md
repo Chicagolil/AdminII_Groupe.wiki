@@ -225,10 +225,25 @@ Pour la gestion des risques résiduels de notre infrastructure, qui inclut le se
 
 ### Procédures de Détection
 
+- **Système de Détection d'Intrusions (IDS)**
+
+- **Intégration des Logs :**
+
 ### Procédure de Réaction
+
+- **Équipe de Réponse aux Incidents :**
+
+- **Protocoles de Communication :**
 
 ### Procédure de Récupération
 
+- **Objectifs de Récupération (RPO et RTO): **
+
+- **Plans de Reprise d'Activité (Disaster Recovery Plan) :**
+
 ### Exercices de Simulation
 
+- **Planification des Exercices**
+- **Déroulement des Exercices**
+- **Analyse Post-Exercice**
 

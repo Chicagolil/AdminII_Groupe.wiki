@@ -311,4 +311,7 @@ Pour protéger le vps et les différents services dans le temps de manière opti
 
 - **Veille Technologique :** 
 
+En tant qu'étudiants curieux et intéressés, on se doit de suivre activement et de s'informer sur les dernières avancées de la cybersécurité. En participant par exemple à des conférences, en s'abonnant à des magazines spécialisés, et via du mentorat en collaborant avec des experts et des organismes de la sécurité informatique. On peut ainsi rester à jour sur des éventuelles nouvelles vulnérabilités, des techniques d'attaques émergentes, et des contre mesures innovantes.
+ 
+On pourra donc adapter notre infrastructure et prévoir des changements dans l'environnement pour maintenir les services de manière viable, on pourra mieux anticiper et réagir aux menaces, optimiser nos processus et technologies, et les prises de décision basées sur les dernières informations disponibles se feront de manière plus éclairée 
 

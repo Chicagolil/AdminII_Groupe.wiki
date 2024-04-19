@@ -306,3 +306,4 @@ centralisé de risques. Ce registre inclura la nature du risque, les actifs affe
 
   - Amélioration Continue : Actualiser les plans de réponse
 
+## Amélioration continue 

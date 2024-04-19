@@ -165,7 +165,9 @@ Vulnérabilités <br>
 
 | # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Dos | Moyenne | Élevé | Elevé | SSh, système de détection | 
+| 1 | Dos | Moyenne | Élevé | Elevé | pare-feu, répartition | 
+| 2 | Hacking | Moyenne | Élevé | Elevé | SSh, système de détection | 
+| 3 | Virus | Faible | Élevé | Elevé | antivirus, restrictions type de fichiers | 
 
 
 

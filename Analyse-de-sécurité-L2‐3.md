@@ -202,6 +202,15 @@ Vulnérabilités <br>
 | 4 | Cross-site Scripting  | Faible | Fort | Moyen | Pare-feu, validation stricte| 
 | 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
 
+## Dns
+
+| # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | DoS | Moyen | Elevé | Moyen | Https | 
+| 2 | Spoofing | Moyen | Élevé | Moyen | DNSSEC | 
+| 3 | Cache Poisoning | Faible | Moyen | Moyen |  validation des entrées, Privilège min db |
+| 4 | Cross-site Scripting  | Faible | Fort | Moyen | Pare-feu, validation stricte| 
+| 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
 
 
 

@@ -129,9 +129,6 @@ Vulnérabilités <br>
 --> Mauvaise gestion des sessions et des authentifications, permettant des usurpations d'identité ou des accès non autorisés.<br>
 --> Manque de mécanismes de vérification et de validation des droits utilisateur avant l'accès aux fonctions critiques.
 
-* **Https**: Le protocole HTTP transmet les données sans les crypter. Donc quoi que ce soit entre l'utilisateur et le serveur web peut voir les requêtes qui y sont et les modifier.
-
-* Problème lié à la db :
 
 ### Dns
 

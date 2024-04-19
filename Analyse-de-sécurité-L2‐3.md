@@ -237,7 +237,7 @@ Pour la gestion des risques résiduels de notre infrastructure, qui inclut le se
 
 ### Procédure de Récupération
 
-- ** Objectifs de Récupération (RPO et RTO): **
+- **Objectifs de Récupération (RPO et RTO):**
 
 - **Plans de Reprise d'Activité (Disaster Recovery Plan) :**
 

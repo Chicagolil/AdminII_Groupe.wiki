@@ -307,3 +307,8 @@ centralisé de risques. Ce registre inclura la nature du risque, les actifs affe
   - Amélioration Continue : Actualiser les plans de réponse
 
 ## Amélioration continue 
+Pour protéger le vps et les différents services dans le temps de manière optimale et dynamique, on doit mettre en place une solution d'amélioration continue. Cette solution/stratégie repose principalement sur deux piliers principaux : la veille technologique et l'analyse quotidienne du fonctionnement des systèmes. 
+
+- **Veille Technologique :** 
+
+

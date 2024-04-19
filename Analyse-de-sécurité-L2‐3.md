@@ -241,17 +241,34 @@ centralisé de risques. Ce registre inclura la nature du risque, les actifs affe
 
 - **Équipe de Réponse aux Incidents :**
 
+  - Constituer une équipe de réponse aux incidents composée de membres formés à la gestion des crises. Cette équipe aura accès rapide aux outils nécessaires pour analyser et neutraliser les incidents.
+
 - **Protocoles de Communication :**
+
+  - Définir des protocoles clairs pour la communication interne et externe en cas d'incident. Cela inclut la notification des parties prenantes et la coordination avec les autorités externes si nécessaire.
 
 ### Procédure de Récupération
 
 - **Objectifs de Récupération (RPO et RTO):**
 
+  - Définir le Recovery Point Objective (RPO) et le Recovery Time Objective (RTO) pour chaque service critique (DNS, web, mail). Le RPO sera de 24 heures et le RTO de 4 heures, reflétant la criticité de nos opérations.
+
 - **Plans de Reprise d'Activité (Disaster Recovery Plan) :**
+
+  - Élaborer et maintenir un plan de reprise d'activité pour chaque service. Ce plan détaillera les étapes de basculement sur les infrastructures de backup et de restauration des données à partir de sauvegardes sécurisées.
 
 ### Exercices de Simulation
 
 - **Planification des Exercices**
-- **Déroulement des Exercices**
+
+  - Fréquence : Organiser des simulations semestrielles pour couvrir divers scénarios de menaces, incluant les attaques externes, les erreurs internes, et les défaillances techniques.
+
+  - Scénarios : Élaborer des scénarios réalistes qui reflètent les risques spécifiques à l'infrastructure de l'organisation, comme une intrusion réseau ou une perte de données critique.
+
+
 - **Analyse Post-Exercice**
+
+  - Debriefing : Réunir les participants après chaque exercice pour évaluer la performance et identifier les points d'amélioration.
+
+  - Amélioration Continue : Actualiser les plans de réponse
 

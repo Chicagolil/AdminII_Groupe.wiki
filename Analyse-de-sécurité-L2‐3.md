@@ -1,8 +1,8 @@
 ### Membres du groupe
 
-**Noppe Hugo**
+**Noppe Hugo** **NoppeHugo**
 
-**De Ryckel Léon**
+**De Ryckel Léon** **Chicagolil**
 
 **Devroye Lilian**
 

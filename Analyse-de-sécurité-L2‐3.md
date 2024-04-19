@@ -219,9 +219,9 @@ Vulnérabilités <br>
 
 Pour la gestion des risques résiduels de notre infrastructure, qui inclut le serveur DNS, le serveur web et le serveur mail, les mesures suivantes seront prises :
 
-** Documentation des Risques Résiduels : **
+- **Documentation des Risques Résiduels :**
 
-** Révision Périodique :  **
+- **Révision Périodique :**
 
 ### Procédures de Détection
 

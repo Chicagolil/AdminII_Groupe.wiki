@@ -220,8 +220,12 @@ Vulnérabilités <br>
 Pour la gestion des risques résiduels de notre infrastructure, qui inclut le serveur DNS, le serveur web et le serveur mail, les mesures suivantes seront prises :
 
 - **Documentation des Risques Résiduels :**
+  - Chaque risque résiduel, y compris ceux non mitigés par les mesures existantes ou les failles zero-day potentielles, sera documenté dans un registre 
+centralisé de risques. Ce registre inclura la nature du risque, les actifs affectés, l'évaluation de l'impact potentiel, et les raisons de l'absence de contre-mesures efficaces.
 
 - **Révision Périodique :**
+
+ - Une révision trimestrielle des risques résiduels sera effectuée pour évaluer de nouvelles vulnérabilités et la pertinence des contre-mesures actuelles. Cette révision sera conduite par nous, les étudiants trop forts en administration.
 
 ### Procédures de Détection
 

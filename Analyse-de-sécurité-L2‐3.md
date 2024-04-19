@@ -206,11 +206,11 @@ Vulnérabilités <br>
 
 | # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | DoS | Moyen | Elevé | Moyen | Https | 
+| 1 | DoS | Moyen | Elevé | Moyen | filtrage , limitation de trafic | 
 | 2 | Spoofing | Moyen | Élevé | Moyen | DNSSEC | 
-| 3 | Cache Poisoning | Faible | Moyen | Moyen |  validation des entrées, Privilège min db |
-| 4 | Cross-site Scripting  | Faible | Fort | Moyen | Pare-feu, validation stricte| 
-| 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
+| 3 | Cache Poisoning | Faible | Moyen | Moyen |  validation des entrées |
+| 4 | Tunneling  | Faible | Moyen | Moyen | restriction type de données | 
+| 5 | Man in the Middle | Faible | Élevé | Élevé |  HTTPS, chiffrement | 
 
 
 

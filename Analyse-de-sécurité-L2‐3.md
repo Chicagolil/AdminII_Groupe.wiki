@@ -165,6 +165,7 @@ Vulnérabilités <br>
 
 | # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | Dos | Moyenne | Élevé | Elevé | SSh, système de détection | 
 
 
 

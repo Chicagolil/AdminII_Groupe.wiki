@@ -2,11 +2,11 @@
 
 **Noppe Hugo** **NoppeHugo**
 
-**De Ryckel Léon** 
+**De Ryckel Léon** **leonderyckel**
 
 **Devroye Lilian** **Chicagolil**
 
-**Derruine Gaspard**
+**Derruine Gaspard** **MonsieurLoki**
 
 # Identification des biens 
 

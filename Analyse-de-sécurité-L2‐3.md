@@ -1,3 +1,9 @@
+### Membres du groupe
+**Noppe Hugo**
+**De Ryckel Léon**
+**Devroye Lilian**
+**Derruine Gaspard**
+
 # Identification des biens 
 
 ### Shéma logique

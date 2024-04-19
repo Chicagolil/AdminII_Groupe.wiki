@@ -225,13 +225,17 @@ centralisé de risques. Ce registre inclura la nature du risque, les actifs affe
 
 - **Révision Périodique :**
 
- - Une révision trimestrielle des risques résiduels sera effectuée pour évaluer de nouvelles vulnérabilités et la pertinence des contre-mesures actuelles. Cette révision sera conduite par nous, les étudiants trop forts en administration.
+  - Une révision trimestrielle des risques résiduels sera effectuée pour évaluer de nouvelles vulnérabilités et la pertinence des contre-mesures actuelles. Cette révision sera conduite par nous, les étudiants trop forts en administration.
 
 ### Procédures de Détection
 
 - **Système de Détection d'Intrusions (IDS)**
 
+  - Installer et configurer des IDS tels que Snort ou Suricata pour surveiller le trafic réseau entrant et sortant des serveurs DNS, web et mail. Ces systèmes aideront à détecter les activités suspectes ou malveillantes basées sur les règles prédéfinies et l'analyse comportementale.
+
 - **Intégration des Logs :**
+
+  - Utiliser un système SIEM pour centraliser et analyser les logs de tous les serveurs et dispositifs de sécurité, permettant une détection rapide des incidents de sécurité.
 
 ### Procédure de Réaction
 

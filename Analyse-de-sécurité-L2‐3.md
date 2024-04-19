@@ -144,3 +144,47 @@ Vulnérabilités <br>
 * **Tunneling**
 
 * **Man in the middle**
+
+
+# Contre-Mesures pour Chaque Menace/Vulnérabilité
+
+## VPS
+
+### Hacking
+
+- **Contre-mesures:**
+  - Mettre en place une authentification forte pour l'accès SSH.
+  - Surveiller les journaux d'accès et la mise en place d'alertes pour détecter les tentatives d'accès qui ne sont pas autorisées.
+
+### DDoS
+
+- **Contre-mesures:**
+  - Utiliser des services de protection DDoS ou des pare-feu anti-DDoS.
+  - Répartir la charge sur plusieurs serveurs pour réduire l'impact des attaques DDoS.
+
+### Virus
+
+- **Contre-mesures:**
+  - Installaler un logiciel antivirus sur le serveur et faire des mises à jour régulière de l'antivirus.
+  - Mettre en place des restrictions strictes sur les types de fichiers autorisés à être téléchargés ou exécutés.
+
+## Serveur Mail
+
+### Spoofing
+
+- **Contre-mesures:**
+  - Implémenter DMARC pour valider l'authenticité des emails.
+  - Utiliser SPF pour spécifier les serveurs autorisés à envoyer des emails pour notre domaine.
+  - Configurer DKIM pour signer numériquement les emails sortants.
+
+### DoS
+
+- **Contre-mesures:**
+  - Utiliser des solutions de filtrage de trafic pour bloquer les requêtes malveillantes.
+  - Configurer des seuils de limitation de connexion pour détecter et bloquer les connexions qui sont excessives.
+
+### Spam
+
+- **Contre-mesures:**
+  - Utiliser des filtres anti-spam avancés pour détecter et bloquer les emails indésirables.
+  - Configurer des listes de réputation pour bloquer les emails provenant de domaines ou d'adresses IP suspectes.

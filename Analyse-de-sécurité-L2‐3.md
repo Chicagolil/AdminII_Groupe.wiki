@@ -315,3 +315,10 @@ En tant qu'étudiants curieux et intéressés, on se doit de suivre activement e
  
 On pourra donc adapter notre infrastructure et prévoir des changements dans l'environnement pour maintenir les services de manière viable, on pourra mieux anticiper et réagir aux menaces, optimiser nos processus et technologies, et les prises de décision basées sur les dernières informations disponibles se feront de manière plus éclairée 
 
+- **Analyse du Fonctionnement Quotidien :** 
+
+Il faut être au courant de ce qui se passe au sein de notre infrastructure, ce qui nécessite une surveillance proactive et une analyse rigoureuse du fonctionnement des systèmes est effectuée, et tout cela quotidiennement. On doit pour ce faire examiner régulièrement les journaux d'évènements, les alertes de sécurité, et les performances des systèmes de détection et de prévention. On doit s'apercevoir le plus rapidement possible s'il y a une anomalie, une brèche ou une défaillance pour minimiser les risques de compromission. 
+
+
+
+

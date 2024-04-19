@@ -203,6 +203,9 @@ Vulnérabilités <br>
 | 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
 
 
+
+
+
 # Contre-Mesures pour Chaque Menace/Vulnérabilité
 
 ## VPS

@@ -203,50 +203,90 @@ Vulnérabilités <br>
 | 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
 
 
-
-
 # Contre-Mesures pour Chaque Menace/Vulnérabilité
 
 ## VPS
 
 ### Hacking
 
-- **Contre-mesures:**
-  - Mettre en place une authentification forte pour l'accès SSH.
-  - Surveiller les journaux d'accès et la mise en place d'alertes pour détecter les tentatives d'accès qui ne sont pas autorisées.
+- Mettre en place une authentification forte pour l'accès SSH.
+- Surveiller les journaux d'accès et mettre en place des alertes pour détecter les tentatives d'accès non autorisées.
 
 ### DDoS
 
-- **Contre-mesures:**
-  - Utiliser des services de protection DDoS ou des pare-feu anti-DDoS.
-  - Répartir la charge sur plusieurs serveurs pour réduire l'impact des attaques DDoS.
+- Utiliser des services de protection DDoS ou des pare-feu anti-DDoS.
+- Répartir la charge sur plusieurs serveurs pour réduire l'impact des attaques DDoS.
 
 ### Virus
 
-- **Contre-mesures:**
-  - Installaler un logiciel antivirus sur le serveur et faire des mises à jour régulière de l'antivirus.
-  - Mettre en place des restrictions strictes sur les types de fichiers autorisés à être téléchargés ou exécutés.
+- Installer un logiciel antivirus sur le serveur et effectuer des mises à jour régulières de l'antivirus.
+- Mettre en place des restrictions strictes sur les types de fichiers autorisés à être téléchargés ou exécutés.
+
+### Bonne pratique
+
+- Il est important de faire des mises à jour régulières de l'OS pour réduire les chances d'exploitation des failles connues.
+- Changer le port d'écoute SSH permet de réduire les attaques automatisées ciblant souvent les ports par défaut.
+- Utiliser un utilisateur avec des droits restreints pour réduire l'impact des compromissions potentielles.
+- Configurer un pare-feu pour réduire la surface d'attaque et protéger contre les intrusions.
+- Installer et configurer Fail2ban pour dissuader les attaques par force brute en bloquant automatiquement les adresses IP suspectes.
+
+## DNS
+
+### Spoofing
+
+- Générer des clés et signer la zone DNSSEC pour garantir l'authenticité des réponses DNS en signant numériquement les enregistrements de zone.
+- Configurer un résolveur pour valider le DNSSEC, assurant ainsi que les réponses DNS sont fiables et non altérées.
+
+### Cache poisoning
+
+- Mettre en place des mécanismes de validation des réponses DNS pour détecter les données malveillantes dans le cache.
+- Limiter l'autorité des réponses DNS mises en cache pour éviter les attaques malveillantes.
+
+### Tunneling DNS
+
+- Utiliser des outils de surveillance du trafic DNS pour détecter les tentatives de tunneling DNS.
+
+### Man-in-the-Middle
+
+- Valider la clé publique via la zone parente pour renforcer la chaîne de confiance DNS et éviter les attaques de type Man-in-the-Middle.
+
+## Serveur Web
+
+### Injection SQL
+
+- Mettre en place des pare-feu d'application web pour filtrer les requêtes malveillantes.
+
+### Cross-site Scripting (XSS)
+
+- Implémenter une validation stricte des entrées utilisateur pour bloquer les scripts malveillants.
+- Utiliser des bibliothèques sécurisées offrant des protections contre les XSS.
+
+### Contrôle d'accès
+
+- Appliquer le principe du moindre privilège en attribuant des autorisations strictement nécessaires à chaque utilisateur.
+- Mettre en place une authentification à plusieurs facteurs pour renforcer la sécurité des comptes.
+
+### Bonne pratique
+
+- Isoler la base de données pour limiter les attaques potentielles sur d'autres services.
+- Utiliser HTTPS via un certificat auto-signé ou Let's Encrypt pour protéger la confidentialité des données transitant entre le serveur et les utilisateurs, assurant ainsi leur intégrité et leur confidentialité.
 
 ## Serveur Mail
 
 ### Spoofing
 
-- **Contre-mesures:**
-  - Implémenter DMARC pour valider l'authenticité des emails.
-  - Utiliser SPF pour spécifier les serveurs autorisés à envoyer des emails pour notre domaine.
-  - Configurer DKIM pour signer numériquement les emails sortants.
+- Implémenter DMARC pour valider l'authenticité des e-mails.
+- Utiliser SPF pour spécifier les serveurs autorisés à envoyer des e-mails pour notre domaine.
+- Configurer DKIM pour signer numériquement les e-mails sortants.
 
 ### DoS
 
-- **Contre-mesures:**
-  - Utiliser des solutions de filtrage de trafic pour bloquer les requêtes malveillantes.
-  - Configurer des seuils de limitation de connexion pour détecter et bloquer les connexions qui sont excessives.
+- Utiliser des solutions de filtrage de trafic pour bloquer les requêtes malveillantes.
+- Configurer des seuils de limitation de connexion pour détecter et bloquer les connexions excessives.
 
 ### Spam
 
-- **Contre-mesures:**
-  - Utiliser des filtres anti-spam avancés pour détecter et bloquer les emails indésirables.
-  - Configurer des listes de réputation pour bloquer les emails provenant de domaines ou d'adresses IP suspectes.
+- Activer SpamAssassin pour filtrer les spams, réduisant ainsi l'exposition des utilisateurs à des e-mails malveillants et nuisibles.
 
 ## Gestion des risques résiduels et procédures de détection/réaction/récupération
 ### Gestion des Risques Résiduels

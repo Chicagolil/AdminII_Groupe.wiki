@@ -152,8 +152,11 @@ Vulnérabilités <br>
 --> Configuration des serveurs DNS qui n'imposent pas de restrictions sur les types de données pouvant être transmises via DNS.
 
 
-* **Man in the middle**
+* **Man in the middle** : Dans une attaque Man in the Middle sur le DNS, un attaquant intercepte et potentiellement modifie les communications entre un utilisateur et un serveur DNS dans le but de rediriger l'utilisateur vers des sites malveillants ou de voler des informations.
+Vulnérabilités <br>
 
+--> Transmission de requêtes DNS en clair sans chiffrement, permettant leur interception facile.<br>
+--> Manque de mesures de sécurité pour authentifier ou sécuriser les communications entre les clients et les serveurs DNS.
 
 # Contre-Mesures pour Chaque Menace/Vulnérabilité
 

@@ -86,7 +86,7 @@ Vulnérabilités<br> --> Capacité de traitement insuffisante pour gérer les pi
 * **Spam**: le spam n'est pas forcément dangereux mais cela peut encombrer les boîtes de réception et masquer les communications importantes, en plus de potentiellement contenir des virus ou autres.
 
 Vulnérabilités<br> --> Configuration inadéquate des filtres anti-spam permettant aux spams de passer.<br>
-               --> Pas de surveillances des activitées spam suspecte.
+                   --> Pas de surveillances des activitées spam suspecte.
 
 * ** Atteinte à la Confidentialité et intégrité des données**: Avec des protocoles de messagerie comme SMTP, POP3 et IMAP sont utilisé, les données sont envoyées en clair, ce qui expose les communications à des risques d'interception et de consultation par des tiers.
 

@@ -214,8 +214,19 @@ Vulnérabilités <br>
 
 ## Gestion des risques résiduels et procédures de détection/réaction/récupération
 ### Gestion des Risques Résiduels
+
+Pour la gestion des risques résiduels de notre infrastructure, qui inclut le serveur DNS, le serveur web et le serveur mail, les mesures suivantes seront prises :
+
+** Documentation des Risques Résiduels : **
+
+** Révision Périodique :  **
+
 ### Procédures de Détection
+
 ### Procédure de Réaction
+
 ### Procédure de Récupération
+
 ### Exercices de Simulation
+
 

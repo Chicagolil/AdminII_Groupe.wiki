@@ -213,11 +213,9 @@ Vulnérabilités <br>
   - Configurer des listes de réputation pour bloquer les emails provenant de domaines ou d'adresses IP suspectes.
 
 ## Gestion des risques résiduels et procédures de détection/réaction/récupération
-###
-###
-###
-###
-###
-###
-###
-###
+### Gestion des Risques Résiduels
+### Procédures de Détection
+### Procédure de Réaction
+### Procédure de Récupération
+### Exercices de Simulation
+

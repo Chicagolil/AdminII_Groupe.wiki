@@ -75,7 +75,7 @@ Vulnérabilités<br> --> Capacité de traitement insuffisante pour gérer les pi
 Vulnérabilités<br> --> Configuration inadéquate des filtres anti-spam permettant aux spams de passer.<br>
                --> Pas de surveillances des activitées spam suspecte.
 
-* **Confidentialité et intégrité des données**: Avec des protocoles de messagerie comme SMTP, POP3 et IMAP sont utilisé, les données sont envoyées en clair, ce qui expose les communications à des risques d'interception et de consultation par des tiers.
+* ** Atteinte à la Confidentialité et intégrité des données**: Avec des protocoles de messagerie comme SMTP, POP3 et IMAP sont utilisé, les données sont envoyées en clair, ce qui expose les communications à des risques d'interception et de consultation par des tiers.
 
 Vulnérabilités<br> --> Transmission de données en clair via des protocoles non sécurisés (SMTP, POP3, IMAP sans TLS).<br>
                --> Stockage des e-mails sans chiffrement, exposant les données à des accès non autorisés.
@@ -167,7 +167,18 @@ Vulnérabilités <br>
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Dos | Moyenne | Élevé | Elevé | pare-feu, répartition | 
 | 2 | Hacking | Moyenne | Élevé | Elevé | SSh, système de détection | 
-| 3 | Virus | Faible | Élevé | Elevé | antivirus, restrictions type de fichiers | 
+| 3 | Virus | Faible | Élevé | Elevé | Élevée, restrictions type de fichiers | 
+
+## Mail
+
+| # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | Spoofing | Élevé | Moyen | Elevé | DMARC, DKIM | 
+| 2 | DoS | Élevé | Élevé | Elevé | filtrage, seuils de limitation de connexion | 
+| 3 | Spam | Élevé | Moyen | Moyen |  filtres anti-spam, listes de réputation |
+| 4 | Atteinte Confidentialité/intégrité | Élevé | Moyen | Moyen | TLS, chiffrement de bout en bout | 
+| 3 | Spam | Élevé | Moyen | Moyen |  filtres anti-spam, listes de réputation | 
+| 3 | Spam | Élevé | Moyen | Moyen |  filtres anti-spam, listes de réputation |  
 
 
 

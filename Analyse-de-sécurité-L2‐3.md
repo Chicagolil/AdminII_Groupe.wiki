@@ -129,6 +129,13 @@ Vulnérabilités <br>
 --> Mauvaise gestion des sessions et des authentifications, permettant des usurpations d'identité ou des accès non autorisés.<br>
 --> Manque de mécanismes de vérification et de validation des droits utilisateur avant l'accès aux fonctions critiques.
 
+* **confidentialité/intégrité des données**: Les vulnérabilités de chiffrement sur les serveurs Web peuvent mettre en péril la confidentialité et l'intégrité des données échangées entre les serveurs et les clients.
+
+Vulnérabilités <br>
+
+--> Transmission de données en clair, permettant à un attaquant d'intercepter facilement ces données.
+-- >Absence de chiffrement rendant les communications vulnérables à des modifications non autorisées.
+
 
 ### Dns
 
@@ -184,6 +191,17 @@ Vulnérabilités <br>
 | 4 | Atteinte Confidentialité/intégrité | Élevé | Moyen | Moyen | TLS, chiffrement de bout en bout | 
 | 5 | Man in the Middle | Moyen | Élevé | Moyen |  TLS | 
 | 6 | Contrôle d'accès | Moyen | Élevé | Élevé | gestion des autorisations |  
+
+## web
+
+| # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | confidentialité/intégrité | Élevé | Moyen | Elevé | Https | 
+| 2 | DoS | Moyen | Élevé | Elevé | filtrage, redondance | 
+| 3 | injection sql | Moyen | Moyen | Moyen |  validation des entrées, Privilège min db |
+| 4 | Cross-site Scripting  | Faible | Fort | Moyen | Pare-feu, validation stricte| 
+| 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
+| 6 | Contrôle d'accès | Moyen | Élevé | Élevé | gestion des autorisations |
 
 
 

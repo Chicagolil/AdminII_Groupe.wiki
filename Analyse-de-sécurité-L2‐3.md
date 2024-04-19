@@ -177,8 +177,8 @@ Vulnérabilités <br>
 | 2 | DoS | Élevé | Élevé | Elevé | filtrage, seuils de limitation de connexion | 
 | 3 | Spam | Élevé | Moyen | Moyen |  filtres anti-spam, listes de réputation |
 | 4 | Atteinte Confidentialité/intégrité | Élevé | Moyen | Moyen | TLS, chiffrement de bout en bout | 
-| 3 | Spam | Élevé | Moyen | Moyen |  filtres anti-spam, listes de réputation | 
-| 3 | Spam | Élevé | Moyen | Moyen |  filtres anti-spam, listes de réputation |  
+| 5 | Man in the Middle | Moyen | Élevé | Moyen |  TLS | 
+| 6 | Contrôle d'accès | Moyen | Élevé | Élevé | gestion des autorisations |  
 
 
 

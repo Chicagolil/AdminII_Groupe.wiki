@@ -1,5 +1,13 @@
 # Identification des biens 
 
+### Shéma logique
+
+<img width="619" alt="Sans titre" src="https://github.com/Chicagolil/AdminII_Groupe/assets/61213088/a09855a3-c22c-4a69-8d77-aea8659e3c0d">
+
+<img width="391" alt="Sans titre2" src="https://github.com/Chicagolil/AdminII_Groupe/assets/61213088/39d60088-5a08-433f-8863-ce4708f21a90">
+
+
+
 ### VPS
 
 * Nous utilisons le vps de léon pour la mise en place des différents service

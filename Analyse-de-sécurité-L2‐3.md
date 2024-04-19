@@ -139,9 +139,18 @@ Vulnérabilités <br>
 --> Non-vérification ou validation insuffisante de l'authenticité des réponses DNS.<br>
 --> Manque d'implémentation de sécurités telles que DNSSEC qui aide à authentifier les sources des données DNS.
 
-* **cache poisoning**
+* **cache poisoning:** C'est une attaque où des données malveillantes sont insérées dans le cache DNS d'un résolveur, ce qui cause le renvoi de réponses incorrectes aux utilisateurs.
 
-* **Tunneling**
+Vulnérabilités <br>
+--> Configuration inadéquate du cache DNS qui ne vérifie pas correctement l'intégrité des données <br>
+--> Faiblesse dans le mécanisme de sécurité qui permet aux attaquants de remplacer le cache par des données altéré.
+
+* **Tunneling Dns** :  c'est une technique qui permet de faire passer des données à travers un firewall en les cachants dans des échanges DNS. Par exemple, des commandes pourraient être intégrées dans des réponses DNS pour prendre le contrôle d'un système.
+
+Vulnérabilités <br>
+--> Surveillance insuffisante du trafic DNS qui permet de masquer et transférer des données malveillantes.<br>
+--> Configuration des serveurs DNS qui n'imposent pas de restrictions sur les types de données pouvant être transmises via DNS.
+
 
 * **Man in the middle**
 

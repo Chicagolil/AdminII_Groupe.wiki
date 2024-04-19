@@ -201,7 +201,7 @@ Vulnérabilités <br>
 | 3 | injection sql | Moyen | Moyen | Moyen |  validation des entrées, Privilège min db |
 | 4 | Cross-site Scripting  | Faible | Fort | Moyen | Pare-feu, validation stricte| 
 | 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
-| 6 | Contrôle d'accès | Moyen | Élevé | Élevé | gestion des autorisations |
+
 
 
 

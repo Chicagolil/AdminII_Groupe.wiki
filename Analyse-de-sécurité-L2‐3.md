@@ -214,3 +214,9 @@ Vulnérabilités <br>
 ## Gestion des risques résiduels et procédures de détection/réaction/récupération
 ###
 ###
+###
+###
+###
+###
+###
+###

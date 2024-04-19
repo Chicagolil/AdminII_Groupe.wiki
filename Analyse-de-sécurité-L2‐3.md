@@ -1,4 +1,4 @@
-## Identification des biens 
+# Identification des biens 
 
 ### VPS
 
@@ -36,7 +36,7 @@
 
 
 
-## Identification des Vulnérabilités et menaces
+# Identification des Vulnérabilités et menaces
 
 ### Vps
 
@@ -157,6 +157,11 @@ Vulnérabilités <br>
 
 --> Transmission de requêtes DNS en clair sans chiffrement, permettant leur interception facile.<br>
 --> Manque de mesures de sécurité pour authentifier ou sécuriser les communications entre les clients et les serveurs DNS.
+
+
+# Analyse des risques
+
+## VPS
 
 # Contre-Mesures pour Chaque Menace/Vulnérabilité
 

@@ -80,13 +80,16 @@ Vulnérabilités<br>  --> Capacité de bande passante insuffisante pour gérer u
 
 * **Virus** : Si un virus venait à etre sur le vps, il pourrait corrompre ses données ainsi que servir de propogation à ce virus vers d'autres systèmes. Il est donc primordial que cela n'arrive pas
 
-* **Attaques brut force** : Technique rudimentaire mais couramment utilisée qui consiste à forcer un accès sur une propriété protégée par un mot de passe en utilisant des programmes qui vont tester toutes les possibilités, plusieurs millions de combinaisons par seconde, sans politique de gestion efficace ou de connexion par clé ssh, ce n'est qu'une question de temps et de patience pour trouver le bon mot de passe. 
-
-* **Vol de clé privé ssh** : Cette clé est unique pour chaque clé générée, il ne devrait y avoir qu'un seul utilisateur pour celle-ci est donc par définition le vol ou la fuite de cette clé risque très probablement de compromettre l'étanchéité du vps aux accès non authorisés.
 
 Vulnérabilités<br>   --> Absence de logiciels antivirus ou de détection d'intrusion sur le VPS pour identifier et stopper les virus.<br>
                  --> Faible segmentation du réseau, permettant à un virus de se propager facilement via d'autres réseaux connectés.<br>
                  --> Manque de restrictions sur les types de fichiers pouvant être téléchargés ou exécutés sur le serveur.<br>
+
+* **Attaques brut force** : Technique rudimentaire mais couramment utilisée qui consiste à forcer un accès sur une propriété protégée par un mot de passe en utilisant des programmes qui vont tester toutes les possibilités, plusieurs millions de combinaisons par seconde, sans politique de gestion efficace ou de connexion par clé ssh, ce n'est qu'une question de temps et de patience pour trouver le bon mot de passe. 
+
+* **Vol de clé privé ssh** : Cette clé est unique pour chaque clé générée, il ne devrait y avoir qu'un seul utilisateur pour celle-ci est donc par définition le vol ou la fuite de cette clé risque très probablement de compromettre l'étanchéité du vps aux accès non authorisés.
+
+* **Attaques par scan de ports** : Les cyberattaquants utilisent souvent des scans de ports pour identifier quels services réseau sont exposés sur un serveur. Chaque service écoutant sur un port peut potentiellement avoir des vulnérabilités non découvertes ou non corrigées. Certains types de malware se propagent en exploitant les services accessibles via des ports ouverts. Si un service vulnérable écoute sur un port ouvert, cela pourrait faciliter l'entrée et la propagation de logiciels malveillants dans le réseau.
 
 ### Serveur Mail
 

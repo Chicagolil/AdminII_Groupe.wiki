@@ -44,8 +44,6 @@ Sur le shéma vous pouvez retrouver
 
 * les sites webs : www.l2-3.ephec-ti.be et blog.l2-3.ephec-ti.be 
 
-* la db 
-
 * 3 Container Docker : 
 - un pour le service nginx qui sera le seul accessible depuis l'extérieur. C'est de la que les utilisateurs pourront consulter nos sites. Ceux-ci sont disponible en https via le port 443. Il est donc indispensable que celui-ci soit toujours disponible car ils communiquent avec les 2 autres containers étant la db et le php
 - Ensuite, nous avons un container pour la db qui va gèrer tous ce qui touche à notre base de données maria db. Celui-ci est seulement accessible depuis notre serveur web.

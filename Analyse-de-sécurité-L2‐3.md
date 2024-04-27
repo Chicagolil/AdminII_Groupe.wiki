@@ -230,7 +230,7 @@ Par contre dans le même genre, dans les "failles humaines", on retrouve aussi t
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Dos | Moyenne | Élevé | Elevé | pare-feu, répartition | 
 | 2 | Sécurisation de l'accès | Moyenne | Élevé | Elevé | changement de port SSh, fail2ban, logs, clé privé/public, etc | 
-| 3 | Virus | Faible | Élevé | Elevé | mise à jour de sécurité, pas de .exe inconnu | 
+| 3 | Virus | Faible | Élevé | Elevé | mise à jour de sécurité, anti-virus | 
 
 ## Mail
 

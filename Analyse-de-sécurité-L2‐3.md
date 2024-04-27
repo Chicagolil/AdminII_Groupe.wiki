@@ -194,9 +194,9 @@ Des manipulateurs mal intentionnés pourraient essayer de tromper et de manipule
 
 * **Phishing** : Les attaquants envoient des e-mails qui semblent provenir de sources légitimes pour inciter les utilisateurs à fournir des informations sensibles ou à cliquer sur des liens malveillants.
 
-* **Pretexting ** : L'attaquant crée un scénario faux mais plausible pour obtenir des informations nécessaires à l'accès non autorisé.
+* **Pretexting** : L'attaquant crée un scénario faux mais plausible pour obtenir des informations nécessaires à l'accès non autorisé.
 
-* **Baiting ** : Des dispositifs physiques comme des clés USB sont utilisés comme leurres. Lorsqu'ils sont connectés à un réseau, ils peuvent libérer des logiciels malveillants.
+* **Baiting** : Des dispositifs physiques comme des clés USB sont utilisés comme leurres. Lorsqu'ils sont connectés à un réseau, ils peuvent libérer des logiciels malveillants.
 
 * **Quid pro quo** : Promesse d'un avantage en échange d'informations, souvent en se faisant passer pour un technicien de support technique.
 

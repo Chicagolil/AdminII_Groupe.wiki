@@ -57,6 +57,8 @@ Sur le shéma vous pouvez retrouver
 
 * les fichiers de configuration
 
+### Base de données MariaDB : 
+Ce bien est de la plus haute importance et le plus critique car il contient toutes les informations privées de l'entreprise, telles que les données clients, les transactions financières et les informations de produits. Une perte, un vol ou une altération de ces données pourrait avoir des conséquences désastreuses tant sur le plan opérationnel que financier.
 
 
 # Identification des Vulnérabilités et menaces

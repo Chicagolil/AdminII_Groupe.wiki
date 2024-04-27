@@ -202,8 +202,8 @@ Le social engineering peut prendre beaucoup de formes mais les techniques les pl
 
 * **Quid pro quo** : Promesse d'un avantage en échange d'informations, souvent en se faisant passer pour un technicien de support technique.
 
-Cependant, cette vulnérabilité est minimisée dans notre cas étant donné que on connait tout les membres du groupe personnellement 
-
+Cependant, cette vulnérabilité est minimisée dans notre cas étant donné que on connait tout les membres du groupe personnellement.
+Par contre dans le même genre, dans les "failles humaines", on retrouve aussi tout les dangers liés aux dégâts que peut faire une personne interne aux services à protéger, que ce soit des conséquences liées à une erreur de manipulation ou un acte délibéré de la part d'un membre de l'équipe... 
 # Analyse des risques
 
 ## VPS

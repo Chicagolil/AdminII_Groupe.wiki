@@ -236,9 +236,11 @@ Vulnérabilités <br>
 
 ### Sécurisation de l'accès
 
-- Mettre en place une authentification forte pour l'accès SSH.
+- Mettre en place une authentification forte pour l'accès SSH. Utiliser des méthodes d'authentification basées sur des clés privées/publiques, plutôt que des mots de passe simples, pour renforcer la sécurité.
 - Surveiller les journaux d'accès et mettre en place des alertes pour détecter les tentatives d'accès non autorisées.
 - fail2ban, un outil de sécurité qui va protéger notre serveur contre les attaques de brute-force et d'autres attaques automatisées
+- Changement de port SSH : Modifier le port par défaut (22) pour l'accès SSH afin de réduire les tentatives d'accès non autorisées souvent sur le port standard.
+
 
 ### DDoS
 

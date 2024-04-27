@@ -189,6 +189,19 @@ Vulnérabilités <br>
 --> Manque de mesures de sécurité pour authentifier ou sécuriser les communications entre les clients et les serveurs DNS.
 
 ### Social engineering 
+
+Des manipulateurs mal intentionnés pourraient essayer de tromper et de manipuler des gens qui ont quelconque privilège ou accès sur ce VPS pour en tirer parti comme récupérer des informations confidentielles, réaliser des actions visant à compromettre la sécurité de l'infrastructure. Dans le contexte de  notre vps, l'ingénierie sociale représente une menace significative. Elle a l'avantage, si bien exécutée, de contourner nombre de dispositifs de sécurité et d'être plus discrète que d'autres attaques plus classique qui "laissent des traces". Le social engineering peut prendre beaucoup de formes mais les techniques les plus récurrentes sont : 
+
+* **Phishing** : Les attaquants envoient des e-mails qui semblent provenir de sources légitimes pour inciter les utilisateurs à fournir des informations sensibles ou à cliquer sur des liens malveillants.
+
+* **Pretexting ** : L'attaquant crée un scénario faux mais plausible pour obtenir des informations nécessaires à l'accès non autorisé.
+
+* **Baiting ** : Des dispositifs physiques comme des clés USB sont utilisés comme leurres. Lorsqu'ils sont connectés à un réseau, ils peuvent libérer des logiciels malveillants.
+
+* **Quid pro quo** : Promesse d'un avantage en échange d'informations, souvent en se faisant passer pour un technicien de support technique.
+
+Cependant, cette vulnérabilité est minimisée dans notre cas étant donné que on connait tout les membres du groupe personnellement 
+
 # Analyse des risques
 
 ## VPS

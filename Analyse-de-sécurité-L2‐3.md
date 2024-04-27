@@ -251,7 +251,7 @@ Par contre dans le même genre, dans les "failles humaines", on retrouve aussi t
 | 2 | DoS | Moyen | Élevé | Elevé | filtrage, redondance | 
 | 3 | injection sql | Moyen | Moyen | Moyen |  validation des entrées, Privilège min db |
 | 4 | Cross-site Scripting  | Faible | Fort | Moyen | Pare-feu, validation stricte| 
-| 5 | Contrôle d'accès | Faible | Élevé | Moyen |  gestion des accès, filtrage | 
+
 
 ## Dns
 

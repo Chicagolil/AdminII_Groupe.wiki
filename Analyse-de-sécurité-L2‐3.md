@@ -66,7 +66,7 @@ Sur le shéma vous pouvez retrouver
 
 ### Vps
 
-* ** Sécurisation de l'accès** : Normalement seuls les membres de ce groupe peuvent se connecter sur le vps de léon. Mais un hackeur pourraient exploiter une faille de sécurité et réussir à se connecter au vps de léon ce qui pourrait causer des dommages et la perte des différents services ou encore utiliser celui-ci à ses fins. Il est donc primordial de sécuriser la gestion des accès au vps.
+* ** Sécurisation de l'accès ** : Normalement seuls les membres de ce groupe peuvent se connecter sur le vps de léon. Mais quelqu'un de mal intentionné pourrait exploiter une faille de sécurité et réussir à se connecter au vps de léon ce qui pourrait causer des dommages et la perte des différents services ou encore utiliser celui-ci à ses fins. Il est donc primordial de sécuriser la gestion des accès au vps.
 
 Vulnérabilités<br>  --> Faiblesses dans les configurations des services qui permettent des accès non autorisés.<br>
                 --> Utilisation de mots de passe faibles qui peuvent être facilement devinés ou craqués par des attaques de force brute.<br>

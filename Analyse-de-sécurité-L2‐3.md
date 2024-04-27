@@ -91,6 +91,9 @@ Vulnérabilités<br>   --> Absence de logiciels antivirus ou de détection d'int
 
 * **Attaques par scan de ports** : Les cyberattaquants utilisent souvent des scans de ports pour identifier quels services réseau sont exposés sur un serveur. Chaque service écoutant sur un port peut potentiellement avoir des vulnérabilités non découvertes ou non corrigées. Certains types de malware se propagent en exploitant les services accessibles via des ports ouverts. Si un service vulnérable écoute sur un port ouvert, cela pourrait faciliter l'entrée et la propagation de logiciels malveillants dans le réseau.
 
+
+
+
 * **Escaladation privilege**: Technique utilisée par les attaquants pour obtenir des droits d'accès plus élevés sur un système que ceux qui leur sont initialement accordés. Cette menace est particulièrement préoccupante car elle permet à un attaquant, une fois dans le système, de s'étendre au-delà de ses permissions initiales et potentiellement de prendre le contrôle total du système. Voici quelques aspects clés de cette menace dans le contexte de la cybersécurité :
 
 Types d'escalade de privilèges: 

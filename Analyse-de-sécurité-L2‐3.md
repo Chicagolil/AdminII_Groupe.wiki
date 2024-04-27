@@ -56,9 +56,9 @@ Sur le shéma vous pouvez retrouver
 * les fichiers de configuration
 
 ### Base de données MariaDB : 
-Les données c'est le petit protégé de la famille, c'est un des assets le plus important pour une entreprise, elle peut contenir le noyau même de ce qu'est l'entreprise comme les données clients, les transactions financières, les informations de produits et j'en passe ... 
+* Les données c'est le petit protégé de la famille, c'est un des assets le plus important pour une entreprise, elle peut contenir le noyau même de ce qu'est l'entreprise comme les données clients, les transactions financières, les informations de produits et j'en passe ... 
 
-La fuite ou le vol de ces données pourrait conduire à des conséquences désastreuses pour l'entreprise, c'est pourquoi il faut absolument protéger leur intégrité, leur disponibilité et leur confidentialité. 
+* La fuite ou le vol de ces données pourrait conduire à des conséquences désastreuses pour l'entreprise, c'est pourquoi il faut absolument protéger leur intégrité, leur disponibilité et leur confidentialité. 
 
 
 

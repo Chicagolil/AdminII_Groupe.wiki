@@ -190,7 +190,9 @@ Vulnérabilités <br>
 
 ### Social engineering 
 
-Des manipulateurs mal intentionnés pourraient essayer de tromper et de manipuler des gens qui ont quelconque privilège ou accès sur ce VPS pour en tirer parti comme récupérer des informations confidentielles, réaliser des actions visant à compromettre la sécurité de l'infrastructure. Dans le contexte de  notre vps, l'ingénierie sociale représente une menace significative. Elle a l'avantage, si bien exécutée, de contourner nombre de dispositifs de sécurité et d'être plus discrète que d'autres attaques plus classique qui "laissent des traces". Le social engineering peut prendre beaucoup de formes mais les techniques les plus récurrentes sont : 
+Des manipulateurs mal intentionnés pourraient essayer de tromper et de manipuler des gens qui ont quelconque privilège ou accès sur ce VPS pour en tirer parti comme récupérer des informations confidentielles, réaliser des actions visant à compromettre la sécurité de l'infrastructure. Dans le contexte de  notre vps,  représente une menace significative. L'ingénierie sociale a l'avantage, si bien exécutée, de contourner nombre de dispositifs de sécurité et d'être plus discrète que d'autres attaques plus classique qui "laissent des traces". 
+
+Le social engineering peut prendre beaucoup de formes mais les techniques les plus récurrentes sont : 
 
 * **Phishing** : Les attaquants envoient des e-mails qui semblent provenir de sources légitimes pour inciter les utilisateurs à fournir des informations sensibles ou à cliquer sur des liens malveillants.
 

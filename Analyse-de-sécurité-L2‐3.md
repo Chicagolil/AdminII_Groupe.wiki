@@ -94,13 +94,12 @@ Vulnérabilités<br>   --> Absence de logiciels antivirus ou de détection d'int
 
 
 
-* **Escaladation privilege**: Technique utilisée par les attaquants pour obtenir des droits d'accès plus élevés sur un système que ceux qui leur sont initialement accordés. Cette menace est particulièrement préoccupante car elle permet à un attaquant, une fois dans le système, de s'étendre au-delà de ses permissions initiales et potentiellement de prendre le contrôle total du système. Voici quelques aspects clés de cette menace dans le contexte de la cybersécurité :
-
+* **Escaladation privilege**: Technique utilisée par les attaquants pour obtenir des droits d'accès plus élevés sur un système que ceux qui leur sont initialement accordés. Cette menace est particulièrement préoccupante car elle permet à un attaquant, une fois dans le système, de s'étendre au-delà de ses permissions initiales et potentiellement de prendre le contrôle total du système. 
 Types d'escalade de privilèges: 
 
-- Escalade verticale (aussi appelée élévation de privilèges) : L'attaquant, opérant initialement avec des droits d'utilisateur standard, acquiert des droits d'administrateur ou de superutilisateur.
+Escalade verticale (aussi appelée élévation de privilèges) : L'attaquant, opérant initialement avec des droits d'utilisateur standard, acquiert des droits d'administrateur ou de superutilisateur.
 
-- Escalade horizontale : L'attaquant étend ses privilèges au niveau utilisateur, accédant à des comptes d'autres utilisateurs ayant les mêmes niveaux de privilèges mais qui peuvent contrôler d'autres informations ou fonctionnalités.
+Escalade horizontale : L'attaquant étend ses privilèges au niveau utilisateur, accédant à des comptes d'autres utilisateurs ayant les mêmes niveaux de privilèges mais qui peuvent contrôler d'autres informations ou fonctionnalités.
 
 ### Serveur Mail
 

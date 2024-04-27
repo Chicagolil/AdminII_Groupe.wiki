@@ -209,7 +209,7 @@ Cependant, cette vulnérabilité est minimisée dans notre cas étant donné que
 | # | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Dos | Moyenne | Élevé | Elevé | pare-feu, répartition | 
-| 2 | Sécurisation de l'accès | Moyenne | Élevé | Elevé | SSh, fail2ban, logs, clé privé/public, etc | 
+| 2 | Sécurisation de l'accès | Moyenne | Élevé | Elevé | changement de port SSh, fail2ban, logs, clé privé/public, etc | 
 | 3 | Virus | Faible | Élevé | Elevé | Élevée, restrictions type de fichiers | 
 
 ## Mail

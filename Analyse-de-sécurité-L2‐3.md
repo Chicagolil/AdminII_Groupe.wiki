@@ -80,6 +80,8 @@ Vulnérabilités<br>  --> Capacité de bande passante insuffisante pour gérer u
 
 * **Virus** : Si un virus venait à etre sur le vps, il pourrait corrompre ses données ainsi que servir de propogation à ce virus vers d'autres systèmes. Il est donc primordial que cela n'arrive pas
 
+* **Attaques brut force**
+
 Vulnérabilités<br>   --> Absence de logiciels antivirus ou de détection d'intrusion sur le VPS pour identifier et stopper les virus.<br>
                  --> Faible segmentation du réseau, permettant à un virus de se propager facilement via d'autres réseaux connectés.<br>
                  --> Manque de restrictions sur les types de fichiers pouvant être téléchargés ou exécutés sur le serveur.<br>

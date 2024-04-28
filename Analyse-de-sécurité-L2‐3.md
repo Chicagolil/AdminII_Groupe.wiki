@@ -16,7 +16,6 @@
 ![VPS Léon](https://github.com/Chicagolil/AdminII_Groupe/assets/147921049/1b178eb3-cef8-4d11-bb33-1c3341708660)
 
 
-<img width="502" alt="Sans titre2" src="https://github.com/Chicagolil/AdminII_Groupe/assets/61213088/1433bbb6-fbbd-4cc8-b416-a6e79ac7e253">
 
 Sur le shéma vous pouvez retrouver 
 -Nos Routeurs

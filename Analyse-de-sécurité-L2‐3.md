@@ -329,9 +329,8 @@ Par contre dans le même genre, dans les "failles humaines", on retrouve aussi t
 - Mettre en place une authentification à plusieurs facteurs pour renforcer la sécurité des comptes.
 
 ### Bonne pratique
-
 - Isoler la base de données pour limiter les attaques potentielles sur d'autres services.
-- Utiliser HTTPS via un certificat auto-signé à des fins de développement mais en dehors de ça, pour la production il est indispensable de se procurer un certificat signé par une autorité de certificat tel que Let's Encrypt pour protéger la confidentialité des données transitant entre le serveur et les utilisateurs, assurant ainsi leur intégrité et leur confidentialité.
+
 
 ## Serveur Mail
 

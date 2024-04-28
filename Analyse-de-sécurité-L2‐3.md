@@ -13,8 +13,8 @@
 ### Shéma logique
 
 ![324029947-a09855a3-c22c-4a69-8d77-aea8659e3c0d](https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/f67513ca-2e72-4b2f-9968-e184bfe8a5fd)
+![VPS Léon](https://github.com/Chicagolil/AdminII_Groupe/assets/147921049/1b178eb3-cef8-4d11-bb33-1c3341708660)
 
-[VPS Léon (1).pdf](https://github.com/Chicagolil/AdminII_Groupe/files/15142248/VPS.Leon.1.pdf)
 
 <img width="502" alt="Sans titre2" src="https://github.com/Chicagolil/AdminII_Groupe/assets/61213088/1433bbb6-fbbd-4cc8-b416-a6e79ac7e253">
 

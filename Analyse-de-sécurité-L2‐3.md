@@ -274,27 +274,23 @@ Par contre dans le même genre, dans les "failles humaines", on retrouve aussi t
 
 - Mettre en place une authentification forte pour l'accès SSH. Utiliser des méthodes d'authentification basées sur des clés privées/publiques, plutôt que des mots de passe simples, pour renforcer la sécurité.
 - Surveiller les journaux d'accès et mettre en place des alertes pour détecter les tentatives d'accès non autorisées.
-- fail2ban, un outil de sécurité qui va protéger notre serveur contre les attaques de brute-force et d'autres attaques automatisées
+- fail2ban, un outil de sécurité qui va protéger notre serveur contre les attaques de brute-force et d'autres attaques automatisées en bloquant automatiquement les adresses IP suspectes
 - Changement de port SSH : Modifier le port par défaut (22) pour l'accès SSH afin de réduire les tentatives d'accès non autorisées souvent sur le port standard.
+
 
 
 ### DDoS
 
 - Utiliser des services de protection DDoS ou des pare-feu anti-DDoS.
 - Répartir la charge sur plusieurs serveurs pour réduire l'impact des attaques DDoS.
+- Il est important de faire des mises à jour régulières de l'OS pour réduire les chances d'exploitation des failles connues.
 
 ### Virus
 
 - Installer un logiciel antivirus sur le serveur et effectuer des mises à jour régulières de l'antivirus.
 - Mettre en place des restrictions strictes sur les types de fichiers autorisés à être téléchargés ou exécutés.
-
-### Bonne pratique
-
-- Il est important de faire des mises à jour régulières de l'OS pour réduire les chances d'exploitation des failles connues.
-- Changer le port d'écoute SSH permet de réduire les attaques automatisées ciblant souvent les ports par défaut.
 - Utiliser un utilisateur avec des droits restreints pour réduire l'impact des compromissions potentielles.
-- Configurer un pare-feu pour réduire la surface d'attaque et protéger contre les intrusions.
-- Installer et configurer Fail2ban pour dissuader les attaques par force brute en bloquant automatiquement les adresses IP suspectes.
+
 
 ## DNS
 

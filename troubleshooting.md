@@ -58,7 +58,7 @@ Status: NOERROR - Cela indique que la requête DNS a été résolue sans erreur.
 <br>
 
 
-* ** --> On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https) car en effet en ayant juste suivi ce qui était mis dans le tp nous ne l'avions juste configuré qu'au niveau de www...** <br>
+* **--> On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https) car en effet en ayant juste suivi ce qui était mis dans le tp nous ne l'avions juste configuré qu'au niveau de www...** <br>
 <img width="767" alt="Capture d’écran 2024-05-14 à 00 23 07" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9f6061c9-8bf3-44bd-bd65-e9facc251b31"> <br>
 
 # Résolution

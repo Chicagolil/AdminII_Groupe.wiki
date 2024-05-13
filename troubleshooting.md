@@ -17,3 +17,5 @@ Ensuite on va aller voir avec un dig pour voir si le probleme ne se trouve pas a
 <img width="611" alt="Capture d’écran 2024-05-13 à 23 35 43" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/0f312fd2-40a8-48ca-beda-ce818e20cccd">
 
 On peut voir que l'on recoit bien une réponse correcte des 2 cotés et que le problème ne se trouve donc pas la.
+Status: NOERROR - Cela indique que la requête DNS a été résolue sans erreur. Le serveur DNS a réussi à trouver un enregistrement correspondant à votre requête.
+ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses de la requête DNS. Un enregistrement A a été retourné, ce qui signifie que le nom de domaine a été correctement résolu en une adresse IP.

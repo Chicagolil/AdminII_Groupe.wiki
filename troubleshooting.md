@@ -29,3 +29,8 @@ ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses d
 
 
 -On va donc utiliser curl pour voir les en-têtes de réponse et suivre les redirections car c'est clairement ce qu il se passe dans notre cas
+- Avec http://blog.l2-3.ephec-ti.be
+<img width="525" alt="Capture d’écran 2024-05-13 à 23 53 40" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/93e474c4-b087-4701-9d79-9b3fd3145589">
+
+- Avec https://blog.l2-3.ephec-ti.be
+<img width="796" alt="Capture d’écran 2024-05-13 à 23 54 07" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/c38c467f-8647-4f06-a5bd-b23154798354">

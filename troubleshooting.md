@@ -13,4 +13,7 @@ On va d'abord voir sur wireshark ce qu'il se passe quand on veut accèder à blo
 - Au niveau de blog.l2-3.ephec-ti.be on voit qu'on recoit un 404 not found comme indiqué dans le navigateur.
 
 
-Ensuite on va aller voir dans la console ce qu'il se passe et pourquoi on recoit la page www sur blog. 
+Ensuite on va aller voir avec un dig pour voir si le probleme ne se trouve pas au niveau du dns
+<img width="611" alt="Capture d’écran 2024-05-13 à 23 35 43" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/0f312fd2-40a8-48ca-beda-ce818e20cccd">
+
+On peut voir que l'on recoit bien une réponse correcte des 2 cotés et que le problème ne se trouve donc pas la.

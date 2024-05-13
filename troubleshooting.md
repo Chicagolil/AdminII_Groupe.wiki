@@ -6,5 +6,5 @@
 Lors du passage en https du tp6, nous nous sommes rendu compte d'un problème. La page www.l2-3.ephec-ti.be marchait bien et était sécuriser en https. Mais le problème réside sur la page blog.l2-3.ephec-ti.be qui elle marchait bien jusqu'à là et qui affichait comme texte "blog". Après avoir configuré nginx en https nous nous sommes donc rendu compte de ce problème sur la page blog. C'est donc assez biazrre que en tappant blog.l2-3.ephec-ti.be on atterisse sur un 404 not found ou en tappant https://blog.l2-3.ephec-ti.be on arrive sur un www alors que l'index html de blog contient toujours "blog"
 
 
-# Outils de diagnostic utilisés : 
+# Identification des outils permettant la collecte des symptômes
 

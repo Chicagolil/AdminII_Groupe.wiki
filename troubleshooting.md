@@ -42,4 +42,15 @@ ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses d
 -Utilisation d'une ia: Pour pouvoir analyser les 2 réponses ci-dessus j'ai entré celle ci sur chatgpt qui m'a répondu ceci:
 <img width="789" alt="Capture d’écran 2024-05-14 à 00 05 35" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9d1cd650-a053-4bc6-9b77-de4125ab8771">
 
--Bon évidemment cela ne prend pas en compte que meme si la requete https réussit celle-ci renvoie la page de www mais cela est une bonne piste concernant le problème. On va donc aller modifier la configuration nginx pour voir ce qui ne va pas.
+-Bon évidemment cela ne prend pas en compte que meme si la requete https réussit celle-ci renvoie la page de www mais cela est une bonne piste concernant le problème. On va donc aller voir la configuration nginx pour voir ce qui ne va pas.
+
+-Premièrement on va analyser la configuration avec l'outil gixy qui permet de vérifier d'éventuelles erreurs dans la configuration nginx 
+<img width="709" alt="Capture d’écran 2024-05-14 à 00 16 14" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/bc2454ee-ffa9-43d9-bc17-1d27ee6d608f">
+
+On peut voir que rien n'est trouvé.
+
+-On va ensuite aller voir le fichier nginx.conf
+<img width="844" alt="Capture d’écran 2024-05-14 à 00 19 37" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/72b03cc0-b338-4738-8d8b-7da45834a4e6">
+
+-On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https)
+

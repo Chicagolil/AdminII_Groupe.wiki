@@ -52,5 +52,13 @@ On peut voir que rien n'est trouvé.
 -On va ensuite aller voir le fichier nginx.conf
 <img width="844" alt="Capture d’écran 2024-05-14 à 00 19 37" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/72b03cc0-b338-4738-8d8b-7da45834a4e6">
 
--On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https)
+-On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https) car en effet en ayant juste suivi ce qui était mis dans le tp nous ne l'avions juste configuré qu'au niveau de www...
+<img width="767" alt="Capture d’écran 2024-05-14 à 00 23 07" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9f6061c9-8bf3-44bd-bd65-e9facc251b31">
+
+# Résolution
+
+On va donc modifier le fichier nginx.conf au niveau de blog et faire la meme config que www et normalement cela devrait marcher! 
+
+<img width="845" alt="Capture d’écran 2024-05-14 à 00 25 01" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/657e644f-1087-4d70-a6b4-5115b53ef0de">
+<img width="743" alt="Capture d’écran 2024-05-14 à 00 26 41" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/e82b5712-5b88-4009-a800-d3c7c88013c5">
 

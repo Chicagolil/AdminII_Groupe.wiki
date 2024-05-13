@@ -8,3 +8,9 @@ Lors du passage en https du tp6, nous nous sommes rendu compte d'un problème. L
 
 # Identification des outils permettant la collecte des symptômes
 
+On va d'abord voir sur wireshark ce qu'il se passe quand on veut accèder à blog.l2-3.ephec-ti.be ou à https://blog.l2-3.ephec-ti.be
+<img width="1226" alt="Capture d’écran 2024-05-13 à 23 21 57" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/545e4cc1-7a19-4605-b3a6-2f65f2770587">
+- Au niveau de blog.l2-3.ephec-ti.be on voit qu'on recoit un 404 not found comme indiqué dans le navigateur.
+
+
+Ensuite on va aller voir dans la console ce qu'il se passe et pourquoi on recoit la page www sur blog. 

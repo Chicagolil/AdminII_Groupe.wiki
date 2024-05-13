@@ -26,3 +26,6 @@ ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses d
 <img width="326" alt="Capture d’écran 2024-05-13 à 23 47 10" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/e6f99b10-9f99-4279-a75b-23c0cc722d5e">
 
 -On peut aussi aller voir dans les logs nginx et dans le error.log aucune erreur ne s'affiche cela est donc très bizarre.
+
+
+-On va donc utiliser curl pour voir les en-têtes de réponse et suivre les redirections car c'est clairement ce qu il se passe dans notre cas

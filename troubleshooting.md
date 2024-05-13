@@ -1,9 +1,13 @@
 #  Identification du problème : 
+
+Lors du passage de http au https du tp6, nous nous sommes rendu compte d'un problème. La page www.l2-3.ephec-ti.be marchait bien et était sécuriser en https. Mais le problème réside sur la page blog.l2-3.ephec-ti.be qui elle marchait bien jusqu'à là et qui affichait comme texte "blog". Après avoir configuré nginx en https nous nous sommes donc rendu compte d'un problème sur la page blog. En entrant http://blog.l2-3.ephec-ti.be on atteris sur un 404 not found ou en tappant https://blog.l2-3.ephec-ti.be on arrive sur la meme page que le www alors que l'index html de blog contient toujours "blog".
+
+
 <img width="1241" alt="Capture d’écran 2024-05-13 à 22 51 19" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/1e5bd6f9-cb93-4c45-bf66-9721833b0f0d">
 <img width="944" alt="Capture d’écran 2024-05-13 à 22 51 32" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9cbc4d37-4ace-46c4-b6ec-7efb60ed092e">
 <img width="401" alt="Capture d’écran 2024-05-13 à 22 50 44" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/1adb4853-6a99-4024-8edd-f44299255974">
 
-Lors du passage en https du tp6, nous nous sommes rendu compte d'un problème. La page www.l2-3.ephec-ti.be marchait bien et était sécuriser en https. Mais le problème réside sur la page blog.l2-3.ephec-ti.be qui elle marchait bien jusqu'à là et qui affichait comme texte "blog". Après avoir configuré nginx en https nous nous sommes donc rendu compte de ce problème sur la page blog. C'est donc assez biazrre que en tappant blog.l2-3.ephec-ti.be on atterisse sur un 404 not found ou en tappant https://blog.l2-3.ephec-ti.be on arrive sur un www alors que l'index html de blog contient toujours "blog"
+
 
 
 # Identification des outils permettant la collecte des symptômes
@@ -28,9 +32,14 @@ ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses d
 -On peut aussi aller voir dans les logs nginx et dans le error.log aucune erreur ne s'affiche cela est donc très bizarre.
 
 
--On va donc utiliser curl pour voir les en-têtes de réponse et suivre les redirections car c'est clairement ce qu il se passe dans notre cas
+-On va donc utiliser curl pour voir les en-têtes de réponse et suivre les redirections car c'est clairement ce qu il se passe dans notre cas:
 - Avec http://blog.l2-3.ephec-ti.be
 <img width="525" alt="Capture d’écran 2024-05-13 à 23 53 40" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/93e474c4-b087-4701-9d79-9b3fd3145589">
 
 - Avec https://blog.l2-3.ephec-ti.be
 <img width="796" alt="Capture d’écran 2024-05-13 à 23 54 07" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/c38c467f-8647-4f06-a5bd-b23154798354">
+
+-Utilisation d'une ia: Pour pouvoir analyser les 2 réponses ci-dessus j'ai entré celle ci sur chatgpt qui m'a répondu ceci:
+<img width="789" alt="Capture d’écran 2024-05-14 à 00 05 35" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9d1cd650-a053-4bc6-9b77-de4125ab8771">
+
+-Bon évidemment cela ne prend pas en compte que meme si la requete https réussit celle-ci renvoie la page de www mais cela est une bonne piste concernant le problème.

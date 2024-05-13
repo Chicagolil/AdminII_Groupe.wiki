@@ -42,4 +42,4 @@ ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses d
 -Utilisation d'une ia: Pour pouvoir analyser les 2 réponses ci-dessus j'ai entré celle ci sur chatgpt qui m'a répondu ceci:
 <img width="789" alt="Capture d’écran 2024-05-14 à 00 05 35" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9d1cd650-a053-4bc6-9b77-de4125ab8771">
 
--Bon évidemment cela ne prend pas en compte que meme si la requete https réussit celle-ci renvoie la page de www mais cela est une bonne piste concernant le problème.
+-Bon évidemment cela ne prend pas en compte que meme si la requete https réussit celle-ci renvoie la page de www mais cela est une bonne piste concernant le problème. On va donc aller modifier la configuration nginx pour voir ce qui ne va pas.

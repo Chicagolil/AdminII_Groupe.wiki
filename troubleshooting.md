@@ -22,4 +22,5 @@ ANSWER: 1 - Cela signifie qu'il y a une réponse dans la section des réponses d
 
 
 -On va aller voir dans le container nginx si le fichier index.html est toujours la ce qui est le cas et voici ce qui devrait s'afficher.
+
 <img width="326" alt="Capture d’écran 2024-05-13 à 23 47 10" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/e6f99b10-9f99-4279-a75b-23c0cc722d5e">

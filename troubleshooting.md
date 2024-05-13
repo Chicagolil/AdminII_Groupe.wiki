@@ -43,8 +43,8 @@ Status: NOERROR - Cela indique que la requête DNS a été résolue sans erreur.
 - Avec https://blog.l2-3.ephec-ti.be <br>
 <img width="796" alt="Capture d’écran 2024-05-13 à 23 54 07" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/c38c467f-8647-4f06-a5bd-b23154798354"> <br>
 
-* Utilisation d'une ia: Pour pouvoir analyser les 2 réponses ci-dessus j'ai entré celle ci sur chatgpt qui m'a répondu ceci: <br>
-<img width="789" alt="Capture d’écran 2024-05-14 à 00 05 35" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9d1cd650-a053-4bc6-9b77-de4125ab8771"> <br>
+* Utilisation d'une ia: Pour pouvoir analyser les 2 réponses ci-dessus j'ai entré celle ci sur chatgpt qui m'a répondu ceci: <br> <br>
+<img width="789" alt="Capture d’écran 2024-05-14 à 00 05 35" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9d1cd650-a053-4bc6-9b77-de4125ab8771"> <br> <br>
 
 -Bon évidemment cela ne prend pas en compte que meme si la requete https réussit celle-ci renvoie la page de www mais cela est une bonne piste concernant le problème. On va donc aller voir la configuration nginx pour voir ce qui ne va pas.
 
@@ -55,10 +55,10 @@ Status: NOERROR - Cela indique que la requête DNS a été résolue sans erreur.
 
 * On va ensuite aller voir le fichier nginx.conf <br>
 <img width="844" alt="Capture d’écran 2024-05-14 à 00 19 37" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/72b03cc0-b338-4738-8d8b-7da45834a4e6">
-<br>
+<br> <br>
 
 
-* **--> On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https) car en effet en ayant juste suivi ce qui était mis dans le tp nous ne l'avions juste configuré qu'au niveau de www...** <br>
+* **--> On peut donc voir que dans le fichier au niveau de blog cela n'a pas été configuré pour la redirection de tout le trafic du port 80 vers le port 443 (https) car en effet en ayant juste suivi ce qui était mis dans le tp nous ne l'avions juste configuré qu'au niveau de www...** <br> <br> <br>
 <img width="767" alt="Capture d’écran 2024-05-14 à 00 23 07" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/9f6061c9-8bf3-44bd-bd65-e9facc251b31"> <br>
 
 # Résolution

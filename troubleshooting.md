@@ -62,3 +62,5 @@ On va donc modifier le fichier nginx.conf au niveau de blog et faire la meme con
 <img width="845" alt="Capture d’écran 2024-05-14 à 00 25 01" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/657e644f-1087-4d70-a6b4-5115b53ef0de">
 <img width="743" alt="Capture d’écran 2024-05-14 à 00 26 41" src="https://github.com/Chicagolil/AdminII_Groupe/assets/147375760/e82b5712-5b88-4009-a800-d3c7c88013c5">
 
+
+On peut voir que ca marche et que la page blog.l2-3.ephec-ti.be s'affiche bien avec bienvenue dans blog!

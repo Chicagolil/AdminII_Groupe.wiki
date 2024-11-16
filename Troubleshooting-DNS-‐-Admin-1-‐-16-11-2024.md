@@ -153,11 +153,78 @@ Je relance le service
 ## Description du problème 
 cfr le point ci-dessus
 ### Résumé : 
+* Le résolveur ne déléguaient pas le requête de la zone woodytoys.lab au soa 
+* Le soa n'écoutaient pas sur les bonnes addresse ip 
 
 ## Proposition de solution 
+cfr le point **Collecte des symptômes**
+### Résumé  : 
+* J'ai modifié dans le résolveur (named.conf), la partie concernant la délégation en rajoutant "forward only"
+* Dans le soa, j'ai modifié le fichier named.conf pour changer les ip qui vont être à l'écoute 
+
+Suffit de voir si le soucis est réglé en essayant de refaire un ping vers le réseau interne 
+
+* ping www.woodytoys.lab 
+
+![image](https://github.com/user-attachments/assets/02989e0c-381d-4eeb-9b6b-2304616b89ec)
+
+* nslookup mail.woodytoys.lab
+
+![image](https://github.com/user-attachments/assets/123bbbf4-6490-437d-8d11-bc89c1e4fa4b)
 
 # Situation 3 
 ## Identification du problème
+Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec netstat -nltpu ou ps -A 
+
+Pas de soucis jusqu'à maintenant 
+
+* On va vérifier que le dhcp fonctionne en vérifiant la configuration ip sur un poste client  ✔
+* On va vérifier la connectivité internet en faisant un ping vers l'extérieur  ✔
+* On va vérifier la résolution DNS externe avec un ping vers www.google.com ✔
+(pas de screen, c'est exactement la même chose que les situations précédentes)
+
+* On va vérifier la résolution interne avec un ping vers une machine interne ❌
+
+![image](https://github.com/user-attachments/assets/088dc439-0cb5-4a90-8e7b-5235a3d4a55c)
+
+
+Il y a donc de nouveau un problème avec la résolution dns interne
+
 ## Collecte des symptômes
+
+on va faire comme précédemment et vérifier que le résolveur délègue bien les requêtes vers le soa 
+
+
+
+* tentative de résolution DNS interne 
+
+![image](https://github.com/user-attachments/assets/f928c359-1b25-40de-a9ff-af85329ca68f)
+
+* capture Wireshark correspondante entre le switch et le soa 
+
+![image](https://github.com/user-attachments/assets/7287dbb4-0d85-4d18-b499-ddd75ec4fb68)
+
+On voit de nouveau que le résolveur ne fait pas correctement son travail, et que le soa ne voit pas la requête qui est censée lui être adressée 
+
+
 ## Description du problème 
+
+cette fois ci, dans le résolveur il manque carrément toute la partie qui concerne la délégation de zone : 
+
+![image](https://github.com/user-attachments/assets/ebaa10a1-9a2c-406f-91a9-8260a943670f)
+
+
+c'est un problème puisqu'il va traiter toutes les requêtes de la même manière, alors que je veux qu'il envoie les requêtes qui concernent la zone woodytoys.lab vers le serveur soa qui est autoritaire dans cette zone.
+
 ## Proposition de solution 
+
+je dois définir deux nouvelles zones, une pour la résolution interne et une pour la résolution interne inverse 
+
+le fichier named.conf final du résolveur doit ressembler à ceci  
+
+![image](https://github.com/user-attachments/assets/58c835b4-fc2b-4549-9040-ba98d58850aa)
+
+* test de résolution interne et résolution interne inverse ✔
+
+![image](https://github.com/user-attachments/assets/af9b0297-641d-4df5-8eb3-0fe2eacf2b5c)
+

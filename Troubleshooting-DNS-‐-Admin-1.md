@@ -2,7 +2,7 @@
 
 # Situation 1 
 ## Identification du problème
-Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec netstat -nltpu ou ps -A 
+Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec **netstat -nltpu** ou **ps -A** 
 
 Pas de soucis jusqu'à maintenant 
 

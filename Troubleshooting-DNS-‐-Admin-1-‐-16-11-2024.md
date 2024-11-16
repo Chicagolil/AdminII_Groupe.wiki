@@ -20,6 +20,18 @@ Liste des outils : Wireshark, ping, traceroute, ip a, dig/nslookup, netstat, aff
 
 # Situation 1 
 ## Identification du problème
+Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec netstat -nltpu ou ps -A 
+Pas de soucis jusqu'à maintenant 
+* On va vérifier que le dhcp fonctionne en vérifiant la configuration ip sur un poste client 
+### ✔
+![image](https://github.com/user-attachments/assets/049b1b5d-7cf2-450a-9d5a-2e354a78a0db)
+
+* On va vérifier la connectivité internet en faisant un ping vers l'extérieur 
+
+### ✔
+![image](https://github.com/user-attachments/assets/88566b84-a39d-4944-99b5-5165051bcbaa)
+
+
 ## Collecte des symptômes
 ## Description du problème 
 ## Proposition de solution 

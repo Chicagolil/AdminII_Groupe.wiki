@@ -21,6 +21,7 @@ Liste des outils : Wireshark, ping, traceroute, ip a, dig/nslookup, netstat, aff
 # Situation 1 
 ## Identification du problème
 Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec netstat -nltpu ou ps -A 
+
 Pas de soucis jusqu'à maintenant 
 
 * On va vérifier que le dhcp fonctionne en vérifiant la configuration ip sur un poste client  ✔

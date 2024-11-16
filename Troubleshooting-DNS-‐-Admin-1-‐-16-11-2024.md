@@ -75,6 +75,25 @@ On peut essayer de refaire un ping vers www.google.com et si ça fonctionne, on 
 
 # Situation 2 
 ## Identification du problème
+Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec netstat -nltpu ou ps -A 
+Pas de soucis jusqu'à maintenant 
+
+* On va vérifier que le dhcp fonctionne en vérifiant la configuration ip sur un poste client  ✔
+
+![image](https://github.com/user-attachments/assets/e80ac2c3-c90a-4f73-b38e-6901102b036a)
+
+* On va vérifier la connectivité internet en faisant un ping vers l'extérieur  ✔
+
+![image](https://github.com/user-attachments/assets/e93fea30-ecb4-4ff1-a85f-ba93b204f6f7)
+
+* On va vérifier la résolution DNS externe avec un ping vers www.google.com ✔
+
+![image](https://github.com/user-attachments/assets/c95088fb-6b5e-4041-abf3-77bd4b8a7e88)
+
+* On va vérifier la résolution interne avec un ping vers une machine interne ❌
+
+![image](https://github.com/user-attachments/assets/b3162cb5-1b82-492a-b2eb-99122e967f9b)
+
 ## Collecte des symptômes
 ## Description du problème 
 ## Proposition de solution 

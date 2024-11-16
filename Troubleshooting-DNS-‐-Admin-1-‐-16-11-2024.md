@@ -181,6 +181,8 @@ Pas de soucis jusqu'à maintenant
 * On va vérifier que le dhcp fonctionne en vérifiant la configuration ip sur un poste client  ✔
 * On va vérifier la connectivité internet en faisant un ping vers l'extérieur  ✔
 * On va vérifier la résolution DNS externe avec un ping vers www.google.com ✔
+
+
 (pas de screen, c'est exactement la même chose que les situations précédentes)
 
 * On va vérifier la résolution interne avec un ping vers une machine interne ❌

@@ -92,10 +92,65 @@ Pas de soucis jusqu'à maintenant
 
 * On va vérifier la résolution interne avec un ping vers une machine interne ❌
 
-![image](https://github.com/user-attachments/assets/b3162cb5-1b82-492a-b2eb-99122e967f9b)
+![image](https://github.com/user-attachments/assets/77d76157-44c7-4aab-9fb6-208f6a2ed3f7)
 
 ## Collecte des symptômes
+On sait donc désormais qu'il y a un problème avec la résolution de noms interne 
+1. On va vérifier si le résolveur délègue bien les requêtes qui concernent la zone woodytoys.lab vers le soa qui fait autorité sur cette zone 
+
+Pour ce faire je vais : 
+* Démarrer une capture Wireshark sur le lien entre le soa et le switch du réseau interne 
+* Depuis un poste client, faire une requête de résolution interne 
+
+* requête Dns interne 
+
+![image](https://github.com/user-attachments/assets/8521d7f5-f4c6-41cf-a796-af3584cef712)
+
+* trace Wireshark correspondante 
+
+![image](https://github.com/user-attachments/assets/783b696c-524d-46ca-a5ff-d3249a605886)
+
+
+On voit ici que l'écran est blanc, ce qui montre que les requêtes ne sont pas délégués depuis le resolveur
+
+Réglons donc ce problème d'abord et voyons si ça règle tout les soucis 
+
+![image](https://github.com/user-attachments/assets/351b55bc-11c3-444a-8a49-d79358bc66d1)
+
+à mon avis ici, il manque l'option "forward only" 
+ce que fait, cette option, c'est qu'il va forcer le résolveur à déléguer la requête dns qui concerne la zone woodytoys.lab sans essayer de la résoudre 
+je rajoute donc la ligne et je réesaie
+
+* requête Dns interne 
+
+![image](https://github.com/user-attachments/assets/8521d7f5-f4c6-41cf-a796-af3584cef712)
+
+* trace Wireshark correspondante 
+
+![image](https://github.com/user-attachments/assets/fcc42b07-abcc-42c3-9f51-8a9379de2fc8)
+
+Ok, on avance, désormais les requêtes arrivent jusqu'au soa mais il semblerait que le service DNS ne soit pas atteignable 
+je vais utiliser netstat -nltpu sur le soa pour essayer d'en apprendre un peu plus
+
+*  netstat -nltpu sur le soa 
+
+![image](https://github.com/user-attachments/assets/0fb30b36-9d50-47a3-9d31-896feab71c73)
+
+le problème ici c'est que le service écoute sur 127.0.0.1 (localhost). Cela signifie que le service DNS est actuellement configuré pour répondre uniquement aux requêtes provenant de la machine locale. 
+
+Pour changer ceci, il faut que j'aille modifier dans le fichier etc/bind/named.conf 
+
+![image](https://github.com/user-attachments/assets/643a7fc9-712c-4175-aeb2-ec9f5f53f390)
+
+à la place de 127.0.0.1 je vais mettre any 
+Le serveur DNS écoutera sur toutes les adresses IP associées à toutes les interfaces réseau pour les requêtes IPv4.
+
+Je relance le service 
+
 ## Description du problème 
+cfr le point ci-dessus
+### Résumé : 
+
 ## Proposition de solution 
 
 # Situation 3 

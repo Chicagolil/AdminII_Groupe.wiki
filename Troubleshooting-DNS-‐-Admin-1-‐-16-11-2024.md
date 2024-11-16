@@ -31,6 +31,8 @@ Pas de soucis jusqu'à maintenant
 
 ![image](https://github.com/user-attachments/assets/88566b84-a39d-4944-99b5-5165051bcbaa)
 
+* On va vérifier la résolution DNS externe avec un ping vers www.google.com ❌
+
 
 ## Collecte des symptômes
 ## Description du problème 

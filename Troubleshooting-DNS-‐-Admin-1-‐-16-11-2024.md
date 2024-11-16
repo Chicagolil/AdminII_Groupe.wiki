@@ -76,6 +76,7 @@ On peut essayer de refaire un ping vers www.google.com et si ça fonctionne, on 
 # Situation 2 
 ## Identification du problème
 Dans un premier temps, on va démarrer les machines et les services et vérifier qu'ils tournent avec netstat -nltpu ou ps -A 
+
 Pas de soucis jusqu'à maintenant 
 
 * On va vérifier que le dhcp fonctionne en vérifiant la configuration ip sur un poste client  ✔
@@ -96,6 +97,7 @@ Pas de soucis jusqu'à maintenant
 
 ## Collecte des symptômes
 On sait donc désormais qu'il y a un problème avec la résolution de noms interne 
+
 1. On va vérifier si le résolveur délègue bien les requêtes qui concernent la zone woodytoys.lab vers le soa qui fait autorité sur cette zone 
 
 Pour ce faire je vais : 

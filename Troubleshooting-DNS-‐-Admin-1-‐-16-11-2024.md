@@ -33,10 +33,45 @@ Pas de soucis jusqu'à maintenant
 
 * On va vérifier la résolution DNS externe avec un ping vers www.google.com ❌
 
+![image](https://github.com/user-attachments/assets/74d9ac4b-8018-4178-91b0-f1c902e4f3fc)
 
 ## Collecte des symptômes
+Afin de récupérer plus d'informations sur ce qui se passe je vais : 
+1. Démarrer une capture wireshark sur le lien entre un poste client et le switch du réseau interne 
+2. Effectuer depuis le poste client un nslookup www.google.com 192.168.0.2 pour interroger le résolveur et générer du traffic DNS que je vais récupérer sur wireshark  
+ 
+* interrogation du résolveur 
+
+![image](https://github.com/user-attachments/assets/db269789-ce43-400f-a76e-6ec94043266f)
+
+* trace Wireshark correspondante 
+
+![image](https://github.com/user-attachments/assets/5d1784f2-0632-49bd-a770-b47d82844a3a)
+
+En observant ces deux Screenshots, on voit que le client arrive à contacter le résolveur, il reçoit aussi une réponse, ça veut dire que le service écoute sur le bon port, mais on voit que la réponse indique un statut REFUSED 
+ 
 ## Description du problème 
+![image](https://github.com/user-attachments/assets/8beb367d-da73-48fd-a32f-0e8053460610)
+
+En observant de plus près la réponse du résolveur, on remarque dans les flags, que le client fait une requête récursive mais que le résolveur ne les accepte pas, il ne peut pas en faire
+On a donc une idée plus précise de ou se trouve le problème de ce résolveur, je vais aller jeter un œil dans le fichier de configuration du résolveur (etc/bind/named.conf) 
+
+* Problème identifié ✔
+
+![image](https://github.com/user-attachments/assets/48734518-6088-4915-8ff8-067abf7668a4)
+
+Voilà, l'adresse réseau qui est autorisée à faire des requêtes récursives n'est pas bonne (192.168.1.0/24), elle n'inclut pas les postes client du réseau interne (192.168.0.0/24)
+
 ## Proposition de solution 
+
+Pour résoudre ce problème il suffit de corriger cette addresse et de relancer le service
+
+On peut essayer de refaire un ping vers www.google.com et si ça fonctionne, on peut en déduire qu'on a réglé le soucis
+
+* Problème réglé ✔
+
+![image](https://github.com/user-attachments/assets/1ad51bee-bd69-4d7c-8d65-043456d2fa85)
+
 
 # Situation 2 
 ## Identification du problème

@@ -11,48 +11,58 @@ On va vérifier tout ça
 
 ![Screenshot_47](https://github.com/user-attachments/assets/19ca2a95-5070-4b96-82e0-f4494d74a38d)
 
-### démarrer le serveur web ✔️
+***
+
+### Démarrer le serveur web ✔️
 
 ![Screenshot_49](https://github.com/user-attachments/assets/5d497334-6c62-4688-b399-3901f4ff9115)
 
-### atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ✔️
+***
+
+### Atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ✔️
 
 ![Screenshot_50](https://github.com/user-attachments/assets/018963d0-96ad-4061-aa06-3a5c36b01405)
 
-### atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ❌
+***
+
+### Atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ❌
 
 ![Screenshot_50](https://github.com/user-attachments/assets/018963d0-96ad-4061-aa06-3a5c36b01405)
+
+
 
 ## Collecte des symptômes 
 
-### capture wireshark entre www et switch et links http://blog.woodytoys.lab depuis un client
+### Capture wireshark entre www et switch et links http://blog.woodytoys.lab depuis un client
 
 **on voit sur la requête http que le champ host dans l'en-tête montre qu'on essaie de demander la page blog.woodytoys.lab 
 ça veut dire qu'on écarte le soucis lié au dns interne**
 
 ![Screenshot_51](https://github.com/user-attachments/assets/6b435f21-9c0f-4f65-bdc6-68394fd4df7f)
 
+***
 
-
-### observation des ports d'écoute avec netstat -nltp 
+### Observation des ports d'écoute avec netstat -nltp 
 
 **on voit bien ici qu'il écoute sur le port par défaut de http et qu'il n'y a pas de discrimination vis-à-vis des adresses Ip**
 
 ![Screenshot_52](https://github.com/user-attachments/assets/58e30923-57d6-4935-9293-f5c8ebae9ea8)
 
+***
 
-
-### outils curl et netcat non disponible sur la VM
+### Outils curl et netcat non disponible sur la VM
 
 ![Screenshot_45](https://github.com/user-attachments/assets/0fafa9c0-15b7-49e6-8dee-64c503d436df)
 
-### vérifier les logs de blog.woodytoys.lab 
+***
+
+### Vérifier les logs de blog.woodytoys.lab 
 
 **pas de logs du tout ici**
 
 ![Screenshot_46](https://github.com/user-attachments/assets/6d8df9c2-6016-4bb2-84e2-6c6f5b97e06a)
 
-
+***
 
 ###  Validation des configurations serveur 
 
@@ -60,6 +70,7 @@ On va vérifier tout ça
 
 ![Screenshot_47](https://github.com/user-attachments/assets/f7a02efb-d956-4f72-99fa-f49487f2bdbb)
 
+***
 
 ### Vérification de la configuration des Virtual Hosts
 
@@ -84,6 +95,7 @@ On a donc identifié le soucis, le site qu'on essaie d'atteindre n'écoute pas s
 
 ![Screenshot_50](https://github.com/user-attachments/assets/a4c220f6-6705-430a-9e7e-dad389574602)
 
+***
 
 ### 2ème solution : changer le port d'écoute du site web 
 **Ici on fait du virtual hosting par nom, donc ça n'a pas de sens de mettre les sites qu'on hébérge sur des ports différents, donc on va faire en sorte d'hébérger blog.woodytoys.lab et www.woodytoys.lab sur le port 80** 
@@ -94,8 +106,9 @@ On a donc identifié le soucis, le site qu'on essaie d'atteindre n'écoute pas s
 
 ![Screenshot_51](https://github.com/user-attachments/assets/154b9949-4452-46b1-b07e-a1c17f031ca3)
 
+***
 
-### test (links http://blog.woodytoys.lab) ✔️
+### Test (links http://blog.woodytoys.lab) ✔️
 
 ![Screenshot_50](https://github.com/user-attachments/assets/29a3d580-4b8a-45c7-9ac6-d61011361660)
 
@@ -108,54 +121,66 @@ L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depui
 
 Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre, la page d'accueil est bel et bien accessible via http://www.woodytoys.lab/index.html.  Le blog, quant à lui, ne semble pas touché par la même bizarrerie.
 
-* démarrer tout les services ✔️ 
+### démarrer tout les services ✔️ 
 
 ![Screenshot_52](https://github.com/user-attachments/assets/9cc18cf7-a52d-406b-b58e-86a892ea42f7)
 
-* démarrer le serveur web ✔️
+***
+
+### démarrer le serveur web ✔️
 
 ![Screenshot_45](https://github.com/user-attachments/assets/c6bdd7b3-a250-4f70-91e9-0c40512842a4)
 
-* atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ✔️
+***
+
+### atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ✔️
 
 ![Screenshot_46](https://github.com/user-attachments/assets/89a9e034-0cc0-4d55-b6bb-4588d2a08c55)
 
-* atteindre www.woodytoys.lab avec links http://www.woodytoys.lab/index.html depuis un client ✔️
+***
+
+### atteindre www.woodytoys.lab avec links http://www.woodytoys.lab/index.html depuis un client ✔️
 
 ![Screenshot_48](https://github.com/user-attachments/assets/483cd293-890f-48f3-8519-d3e9c8071e76)
 
 
-* atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ❌
+
+### atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ❌
 
 ![Screenshot_47](https://github.com/user-attachments/assets/c8671ac1-c817-471d-8919-7a36d5efce14)
 
 ## Collecte des symptômes 
 
-* capture wireshark entre www et switch et links http://www.woodytoys.lab depuis un client
+### capture wireshark entre www et switch et links http://www.woodytoys.lab depuis un client
 
 **pas de soucis dans la requête (dns ok ✔️), mais regardons de plus près la réponse du serveur :**
 * le serveur répond avec un statut 404 not found, ce qui signifie que c'est une erreur côté client, le serveur ne trouve pas la page que le client désire contacter
 
 ![Screenshot_45](https://github.com/user-attachments/assets/b07ff1b2-de2f-4765-ad00-a1ebda304c37)
 
+***
 
-* **pas besoin de vérifier les ports puisque on a une réponse donc à priori ce n'est pas le problème**
+### **Pas besoin de vérifier les ports puisque on a une réponse donc à priori ce n'est pas le problème**
 
+***
 
-*  Validation des configurations serveur 
+###  Validation des configurations serveur 
 
 **la configuration ne présente aucun problème**
 
 ![Screenshot_47](https://github.com/user-attachments/assets/f7a02efb-d956-4f72-99fa-f49487f2bdbb)
 
+***
 
-* Vérification de la configuration des Virtual Hosts
+### Vérification de la configuration des Virtual Hosts
 
 **pas de problème à première vue**
 
 ![Screenshot_47](https://github.com/user-attachments/assets/4139aa86-8406-4359-bb89-e6f8fafa884c)
 
-* vérifier les logs de www.woodytoys.lab
+***
+
+### Vérifier les logs de www.woodytoys.lab
 
 **Ligne 1**
 
@@ -171,23 +196,26 @@ A priori le soucis se trouve dans la configuration du virtualhost www.woodytoys.
 
 Vérifions cette hypothèse, en allant voir la configuration dans /etc/apache2/sites-available/www-woodytoys-lab.conf
 
+C'est confirmé, ce virtualhost est configuré pour servir la page home.html quand on interroge la racine de ce host or le ficher s'appelle index.html
+
+
 ![Screenshot_48](https://github.com/user-attachments/assets/8c56e05b-c006-4ef4-97cf-da77db7c7eed)
 
-C'est confirmé, ce virtualhost est configuré pour servir la page home.html quand on interroge la racine de ce host or le ficher s'appelle index.html
 
 ## Proposition de solution 
 
 
 On peut résoudre ce problème de plusieurs, par exemple remplacer le "home.html" par "index.html" dans le fichier de configuration de ce host, mais on va plutôt choisir de changer le nom du fichier html dans le serveur, ça fait plus de sens étant que ce fichier est censé représenter la page d'accueil du host 
 
-Pour ce faire, on va se rendre dans /var/www/html/www et changer le nom du fichier 
+* Pour ce faire, on va se rendre dans /var/www/html/www et changer le nom du fichier 
 
 ![Screenshot_49](https://github.com/user-attachments/assets/c1120651-0ae3-48a2-b98c-a1e59899a956)
 
+***
 
-**Redémarrer apache : service apache2 reload**
+### **Redémarrer apache : service apache2 reload**
 
-### test (links http://www.woodytoys.lab) ✔️
+### Test (links http://www.woodytoys.lab) ✔️
 
 ![Screenshot_50](https://github.com/user-attachments/assets/cc0e9073-7265-46ce-8d6d-0925dea5d5bf)
 

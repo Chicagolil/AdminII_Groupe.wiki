@@ -121,37 +121,37 @@ L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depui
 
 Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre, la page d'accueil est bel et bien accessible via http://www.woodytoys.lab/index.html.  Le blog, quant à lui, ne semble pas touché par la même bizarrerie.
 
-### démarrer tout les services ✔️ 
+### Démarrer tout les services ✔️ 
 
 ![Screenshot_52](https://github.com/user-attachments/assets/9cc18cf7-a52d-406b-b58e-86a892ea42f7)
 
 ***
 
-### démarrer le serveur web ✔️
+### Démarrer le serveur web ✔️
 
 ![Screenshot_45](https://github.com/user-attachments/assets/c6bdd7b3-a250-4f70-91e9-0c40512842a4)
 
 ***
 
-### atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ✔️
+### Atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ✔️
 
 ![Screenshot_46](https://github.com/user-attachments/assets/89a9e034-0cc0-4d55-b6bb-4588d2a08c55)
 
 ***
 
-### atteindre www.woodytoys.lab avec links http://www.woodytoys.lab/index.html depuis un client ✔️
+### Atteindre www.woodytoys.lab avec links http://www.woodytoys.lab/index.html depuis un client ✔️
 
 ![Screenshot_48](https://github.com/user-attachments/assets/483cd293-890f-48f3-8519-d3e9c8071e76)
 
 
 
-### atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ❌
+### Atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ❌
 
 ![Screenshot_47](https://github.com/user-attachments/assets/c8671ac1-c817-471d-8919-7a36d5efce14)
 
 ## Collecte des symptômes 
 
-### capture wireshark entre www et switch et links http://www.woodytoys.lab depuis un client
+### Capture wireshark entre www et switch et links http://www.woodytoys.lab depuis un client
 
 **pas de soucis dans la requête (dns ok ✔️), mais regardons de plus près la réponse du serveur :**
 * le serveur répond avec un statut 404 not found, ce qui signifie que c'est une erreur côté client, le serveur ne trouve pas la page que le client désire contacter

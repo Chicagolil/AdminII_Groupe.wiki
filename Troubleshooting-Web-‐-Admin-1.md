@@ -7,25 +7,25 @@
 L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depuis la dernière maintenance, effectuée par un stagiaire.  Le serveur gère deux sites : le site www.woodytoys.lab et le site blog.woodytoys.lab.  Actuellement, l'adresse blog.woodytoys.lab affiche le site web principal au lieu du blog lui-même! 
 
 On va vérifier tout ça 
-* démarrer tout les services ✔️ 
+### démarrer tout les services ✔️ 
 
 ![Screenshot_47](https://github.com/user-attachments/assets/19ca2a95-5070-4b96-82e0-f4494d74a38d)
 
-* démarrer le serveur web ✔️
+### démarrer le serveur web ✔️
 
 ![Screenshot_49](https://github.com/user-attachments/assets/5d497334-6c62-4688-b399-3901f4ff9115)
 
-* atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ✔️
+### atteindre www.woodytoys.lab avec links http://www.woodytoys.lab depuis un client ✔️
 
 ![Screenshot_50](https://github.com/user-attachments/assets/018963d0-96ad-4061-aa06-3a5c36b01405)
 
-* atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ❌
+### atteindre blog.woodytoys.lab avec links http://blog.woodytoys.lab depuis un client ❌
 
 ![Screenshot_50](https://github.com/user-attachments/assets/018963d0-96ad-4061-aa06-3a5c36b01405)
 
 ## Collecte des symptômes 
 
-* capture wireshark entre www et switch et links http://blog.woodytoys.lab depuis un client
+### capture wireshark entre www et switch et links http://blog.woodytoys.lab depuis un client
 
 **on voit sur la requête http que le champ host dans l'en-tête montre qu'on essaie de demander la page blog.woodytoys.lab 
 ça veut dire qu'on écarte le soucis lié au dns interne**
@@ -34,7 +34,7 @@ On va vérifier tout ça
 
 
 
-* observation des ports d'écoute avec netstat -nltp 
+### observation des ports d'écoute avec netstat -nltp 
 
 **on voit bien ici qu'il écoute sur le port par défaut de http et qu'il n'y a pas de discrimination vis-à-vis des adresses Ip**
 
@@ -42,11 +42,11 @@ On va vérifier tout ça
 
 
 
-* outils curl et netcat non disponible sur la VM
+### outils curl et netcat non disponible sur la VM
 
 ![Screenshot_45](https://github.com/user-attachments/assets/0fafa9c0-15b7-49e6-8dee-64c503d436df)
 
-* vérifier les logs de blog.woodytoys.lab 
+### vérifier les logs de blog.woodytoys.lab 
 
 **pas de logs du tout ici**
 
@@ -54,14 +54,14 @@ On va vérifier tout ça
 
 
 
-*  Validation des configurations serveur 
+###  Validation des configurations serveur 
 
 **la configuration ne présente aucun problème**
 
 ![Screenshot_47](https://github.com/user-attachments/assets/f7a02efb-d956-4f72-99fa-f49487f2bdbb)
 
 
-* Vérification de la configuration des Virtual Hosts
+### Vérification de la configuration des Virtual Hosts
 
 *:8000 blog.woodytoys.lab : Ce Virtual Host écoute sur le port 8000 au nom de blog.woodytoys.lab
 

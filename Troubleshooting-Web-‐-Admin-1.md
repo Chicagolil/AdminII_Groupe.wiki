@@ -1,5 +1,7 @@
 # Rapport fait le 07/12/24 par DEVROYE Lilian et ADAM Edouard 
+`Travail fait via discord`
 
+![Screenshot_51](https://github.com/user-attachments/assets/c509238b-3460-448f-9ba7-7e6132da2a89)
 
 # Situation 1
 
